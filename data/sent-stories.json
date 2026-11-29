@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.wsj.com/tech/jensen-huang-backdoor-ai-data-centers-a5e4499d",
-      "title": "Nvidia Sanctions Gap Enabled Chip Access",
-      "sentAt": "2026-11-15"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan",
-      "title": "Apple Eyes 2027 for Smart Glasses Debut",
-      "sentAt": "2026-11-15"
-    },
-    {
-      "url": "https://asia.nikkei.com/editor-s-picks/interview/tsmc-seeks-to-back-next-chip-titan-with-new-investment-arm",
-      "title": "TSMC Launches $500M Chip Startup Fund",
-      "sentAt": "2026-11-15"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-14/tech-giants-face-more-grid-cost-pressure-on-democratic-sweep",
-      "title": "Applied Digital Seeks Billions in Power Guarantees",
-      "sentAt": "2026-11-15"
-    },
-    {
-      "url": "https://fintech.global/2026/11/13/databento-hits-1-1bn-valuation-with-100m-series-c/",
-      "title": "Databento Secures $100M at $1.1B Valuation",
-      "sentAt": "2026-11-15"
-    },
-    {
-      "url": "https://www.upstartsmedia.com/p/nidus-ai-robotics-raises-30m",
-      "title": "Nidus Raises $30M for Defense Manufacturing AI",
-      "sentAt": "2026-11-15"
-    },
-    {
-      "url": "https://tech.eu/2026/11/12/nebuly-raises-21m-series-a-to-turn-ai-investments-into-measurable-results/",
-      "title": "Nebuly Raises $21M Series A for AI Agent ROI",
-      "sentAt": "2026-11-15"
-    },
-    {
-      "url": "https://nypost.com/2026/11/14/business/how-ex-nvidia-ceo-jensen-huang-threw-tantrums-in-the-office-dressed-down-tech-execs-i-hope-you-die/",
-      "title": "Insiders Detail Jensen Huang Office Tantrums",
-      "sentAt": "2026-11-15"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-13/stablecoins-are-becoming-crypto-s-killer-app-across-latin-america",
-      "title": "USD Stablecoin Use Surges in Latin America",
-      "sentAt": "2026-11-15"
-    },
-    {
-      "url": "https://variety.com/2026/music/features/inside-first-ai-music-awards-sonic-intelligence-academy-1236947847/",
-      "title": "First AI Music Awards Hampered by Technical Issues",
-      "sentAt": "2026-11-15"
-    },
-    {
       "url": "https://www.cnbc.com/2026/11/16/nvidia-ceo-jensen-huang.html",
       "title": "Nvidia Board Rules Out Jensen Huang Return as CEO",
       "sentAt": "2026-11-16"
@@ -699,6 +649,56 @@
       "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
       "title": "AI Researchers Debate Feasibility of Intelligence Explosion Before 2029",
       "sentAt": "2026-11-28"
+    },
+    {
+      "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
+      "title": "Iran Used Starlink in Attacks on US Forces, Prompting SpaceX Restrictions",
+      "sentAt": "2026-11-29"
+    },
+    {
+      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "title": "DeepMind Credits RSI Advancements for Frontier AI Resurgence",
+      "sentAt": "2026-11-29"
+    },
+    {
+      "url": "https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia",
+      "title": "Nvidia Imposes Strict Controls Over Neocloud Chip Allocations",
+      "sentAt": "2026-11-29"
+    },
+    {
+      "url": "https://www.businessinsider.com/leopold-aschenbrenner-investor-letter-reaction-tech-investors-elon-musk-2026-11",
+      "title": "Leopold Aschenbrenner's Leaked Q3 Letter Sparks Tech Debate",
+      "sentAt": "2026-11-29"
+    },
+    {
+      "url": "https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449",
+      "title": "Critical Flaw Discovered in India's DIGIT E-Government Platform",
+      "sentAt": "2026-11-29"
+    },
+    {
+      "url": "https://www.thetimes.com/uk/media/article/netflix-viewers-pay-bbc-licence-fee-8jzj0ql68",
+      "title": "UK Plans BBC License Fee Requirement for Streaming Subscribers",
+      "sentAt": "2026-11-29"
+    },
+    {
+      "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+      "title": "Samsung Previews Humanoid Robot Prototype Ahead of CES",
+      "sentAt": "2026-11-29"
+    },
+    {
+      "url": "https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a",
+      "title": "Newsletter Growth Cools as Substack and Beehiiv Face Headwinds",
+      "sentAt": "2026-11-29"
+    },
+    {
+      "url": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13",
+      "title": "Russian VC Holds Multibillion-Dollar Stake in Tether",
+      "sentAt": "2026-11-29"
+    },
+    {
+      "url": "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai",
+      "title": "Safety Audit of DeepSeek V4 Pro Shows Limited Self-Replication Risks",
+      "sentAt": "2026-11-29"
     }
   ]
 }
