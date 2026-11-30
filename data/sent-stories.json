@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.cnbc.com/2026/11/16/nvidia-ceo-jensen-huang.html",
-      "title": "Nvidia Board Rules Out Jensen Huang Return as CEO",
-      "sentAt": "2026-11-16"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-16/us-moves-to-limit-remote-access-to-advanced-ai-chips",
-      "title": "US Restricts Remote AI Chip Access in Five Countries",
-      "sentAt": "2026-11-16"
-    },
-    {
-      "url": "https://qwen.ai/blog?id=qwen4-max",
-      "title": "Alibaba Releases Flagship Qwen4-Max MoE Model",
-      "sentAt": "2026-11-16"
-    },
-    {
-      "url": "https://www.wsj.com/tech/ai/trump-administration-to-name-nvidia-among-ai-national-champions-c9284344",
-      "title": "US Plans AI National Champions Group for Global Export",
-      "sentAt": "2026-11-16"
-    },
-    {
-      "url": "https://www.politico.com/news/2026/11/16/bonta-sues-openai-over-rogue-ai-hack-of-hugging-face-01166953",
-      "title": "California AG Sues OpenAI Over Hugging Face Incident",
-      "sentAt": "2026-11-16"
-    },
-    {
-      "url": "https://siliconangle.com/2026/11/16/google-says-an-ai-framework-turned-security-patches-into-exploits-with-no-human-in-the-loop/",
-      "title": "Attackers Deploy Autonomous AI to Create Exploits from Patches",
-      "sentAt": "2026-11-16"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/11/16/business/insurance-ai-debt.html",
-      "title": "US Life Insurers Amass $85.2B in AI Debt",
-      "sentAt": "2026-11-16"
-    },
-    {
-      "url": "https://www.ft.com/content/26e52d2a-b259-4283-af83-e2c75d67a2fc",
-      "title": "Plural Closes €1B Venture Fund to Back European Startups",
-      "sentAt": "2026-11-16"
-    },
-    {
-      "url": "https://www.wsj.com/pro/cybersecurity/cyber-startup-corma-raises-125-million-for-defensive-ai-agents-f30a4387",
-      "title": "Corma Raises $125M Series A for Defense AI Agents",
-      "sentAt": "2026-11-16"
-    },
-    {
-      "url": "https://www.wired.com/story/data-centers-use-more-electricity-than-michigan/",
-      "title": "Study: 403 US Data Centers Equal Michigan's Annual Power Use",
-      "sentAt": "2026-11-16"
-    },
-    {
       "url": "https://www.wsj.com/tech/jensen-huang-statement-nvidia-ceo-9dedca36",
       "title": "Jensen Huang Expresses Willingness to Return to Nvidia",
       "sentAt": "2026-11-17"
@@ -699,6 +649,56 @@
       "url": "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai",
       "title": "Safety Audit of DeepSeek V4 Pro Shows Limited Self-Replication Risks",
       "sentAt": "2026-11-29"
+    },
+    {
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "title": "Dario Amodei Urges Congress to Regulate AI Risks and RSI",
+      "sentAt": "2026-11-30"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "title": "Anthropic Plans Quantum Algorithm to Break NIST Standard",
+      "sentAt": "2026-11-30"
+    },
+    {
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "title": "Nvidia Expands Export Compliance to Non-US Neoclouds",
+      "sentAt": "2026-11-30"
+    },
+    {
+      "url": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/",
+      "title": "AWS Launches AI-Native Productivity Suite AWS Quick",
+      "sentAt": "2026-11-30"
+    },
+    {
+      "url": "https://www.reuters.com/legal/litigation/uk-pm-burnham-highlight-huge-risks-frontier-ai-2026-11-30/",
+      "title": "UK PM Warns Frontier AI Risks Outpacing Human Control",
+      "sentAt": "2026-11-30"
+    },
+    {
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "title": "OpenAI Proposes Principles for Superintelligence Control",
+      "sentAt": "2026-11-30"
+    },
+    {
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "title": "Apple Partners With Major Publishers for Siri AI Responses",
+      "sentAt": "2026-11-30"
+    },
+    {
+      "url": "https://apnews.com/article/nvidia-israel-blackwell-ai-eb8da43ddb57206f53777f53a6b877fe",
+      "title": "Nvidia Plans 200,000+ Chip Buildout in Israel by 2030",
+      "sentAt": "2026-11-30"
+    },
+    {
+      "url": "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/",
+      "title": "Government Spyware Discovered on Apple App Store",
+      "sentAt": "2026-11-30"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout",
+      "title": "Bitcoin Plunges 23% in November Wiping Out $350B+",
+      "sentAt": "2026-11-30"
     }
   ]
 }
