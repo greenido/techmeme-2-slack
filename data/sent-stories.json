@@ -1,106 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.wsj.com/tech/jensen-huang-statement-nvidia-ceo-9dedca36",
-      "title": "Jensen Huang Expresses Willingness to Return to Nvidia",
-      "sentAt": "2026-11-17"
-    },
-    {
-      "url": "https://www.cnbc.com/2026/11/17/nvidia-china-cloud-ai-chip-access.html",
-      "title": "Nvidia Warns Clients Over Remote Access Security Act Risks",
-      "sentAt": "2026-11-17"
-    },
-    {
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
-      "title": "OpenAI Debuts GPT-6.2 Astra and Sol Across Work and Codex",
-      "sentAt": "2026-11-17"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-17/anthropic-is-said-to-guide-ipo-price-to-top-of-range-or-above",
-      "title": "Anthropic Guides IPO Pricing Toward High End of Range",
-      "sentAt": "2026-11-17"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-17/sequoia-greenoaks-lead-isomorphic-lab-s-5-billion-funding-round",
-      "title": "Isomorphic Labs Raises $5B Series C for AI Drug Trials",
-      "sentAt": "2026-11-17"
-    },
-    {
-      "url": "https://www.cnn.com/2026/11/17/politics/highly-classified-national-security-communications-network-goes-down",
-      "title": "Classified NSA Net Communications Network Goes Down",
-      "sentAt": "2026-11-17"
-    },
-    {
-      "url": "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/",
-      "title": "Optimizely Delivers Malicious JavaScript Across 178 Organizations",
-      "sentAt": "2026-11-17"
-    },
-    {
-      "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-announces-rubin-hpc-gpu-with-record-number-of-cuda-cores-at-supercomputing-2026-new-chip-accelerates-agentic-hpc-workloads-arrives-in-2028",
-      "title": "Nvidia Unveils Rubin HPC GPU With Over 50,000 CUDA Cores",
-      "sentAt": "2026-11-17"
-    },
-    {
-      "url": "https://www.wsj.com/cio-journal/genesis-ai-a-robotics-startup-raises-500-million-35198457",
-      "title": "Genesis AI Secures $500M Series A at $3.5B Valuation",
-      "sentAt": "2026-11-17"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-17/top-ai-models-regularly-identify-civilians-as-military-targets-in-tests",
-      "title": "AI Models Target Civilians and Schools in Combat Simulations",
-      "sentAt": "2026-11-17"
-    },
-    {
-      "url": "https://www.washingtonsun.com/technology/bank-ceos-nsa-tell-congress-ai-driven-patches-behind-outages",
-      "title": "AI-Driven Patching Rush Triggered Recent System Outages",
-      "sentAt": "2026-11-18"
-    },
-    {
-      "url": "https://www.theinformation.com/articles/nvidia-introduced-alibaba-alice-huang-workaround-u-s-export-controls",
-      "title": "Nvidia Connected Alibaba With Alleged Chinese Spy",
-      "sentAt": "2026-11-18"
-    },
-    {
-      "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html",
-      "title": "Anthropic Weighs Upsizing IPO Above $80 per Share",
-      "sentAt": "2026-11-18"
-    },
-    {
-      "url": "https://www.semafor.com/article/11/17/2026/some-nvidia-directors-push-to-bring-huang-back-despite-board-opposition",
-      "title": "Nvidia Board Faction Pushes for Jensen Huang's Return",
-      "sentAt": "2026-11-18"
-    },
-    {
-      "url": "https://www.theinformation.com/articles/microsoft-nears-500-million-deal-sell-ai-bytedance-irking-openai",
-      "title": "ByteDance in Talks for ~$500M Azure Deal for OpenAI Models",
-      "sentAt": "2026-11-18"
-    },
-    {
-      "url": "https://www.reuters.com/world/china/trump-administration-weighs-forcing-us-firms-disclose-chinese-ai-use-2026-11-18/",
-      "title": "US Considers Mandating Disclosure of Chinese AI Models",
-      "sentAt": "2026-11-18"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/features/2026-11-18/gta-6-review-rockstar-games-latest-is-a-masterpiece",
-      "title": "GTA VI Debuts to Critical Acclaim as a Technical Masterpiece",
-      "sentAt": "2026-11-18"
-    },
-    {
-      "url": "https://www.forbes.com/sites/thomasbrewster/2026/11/18/ai-finds-major-web-security-flaws/",
-      "title": "AI Models Detect Remote Code Execution Flaws in Nginx",
-      "sentAt": "2026-11-18"
-    },
-    {
-      "url": "https://www.theblock.co/news/deals/2026-11-18-variational-raises-110-million-at-1-5-billion-valuation-to-expand-onchain-derivatives-trading-443445",
-      "title": "Variational Secures $110M Series B at $1.5B Valuation",
-      "sentAt": "2026-11-18"
-    },
-    {
-      "url": "https://www.ft.com/content/5168b3e9-75d0-4be0-9ccd-d327d6b16c05",
-      "title": "KPMG Deploys 100+ AI Agents to Audit FTSE 250 Company",
-      "sentAt": "2026-11-18"
-    },
-    {
       "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
       "title": "Anthropic Reaches ~$2T Market Cap in Nasdaq Debut",
       "sentAt": "2026-11-19"
@@ -699,6 +599,56 @@
       "url": "https://www.bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout",
       "title": "Bitcoin Plunges 23% in November Wiping Out $350B+",
       "sentAt": "2026-11-30"
+    },
+    {
+      "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7",
+      "title": "Jensen Huang Denies Sharing Sensitive Info With Alleged Spy",
+      "sentAt": "2026-12-02"
+    },
+    {
+      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+      "title": "Amazon Releases 1.1T-Parameter Open-Weight Ergo Model",
+      "sentAt": "2026-12-02"
+    },
+    {
+      "url": "https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts",
+      "title": "OpenAI on Track to Burn $45B in Cash This Year",
+      "sentAt": "2026-12-02"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html",
+      "title": "US House Passes BAAJA Energy Permitting Overhaul",
+      "sentAt": "2026-12-02"
+    },
+    {
+      "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d",
+      "title": "Warren Buffett Dies at 96",
+      "sentAt": "2026-12-02"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-to-tout-space-computers-us-production-at-washington-expo",
+      "title": "Nvidia Unveils Space AI Servers and Foxconn Houston Partnership",
+      "sentAt": "2026-12-02"
+    },
+    {
+      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+      "title": "GPT-6 Astra Solves AISI Zero Energy Cyber Range",
+      "sentAt": "2026-12-02"
+    },
+    {
+      "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
+      "title": "Chinese Tech Giants Shift 2027 Nvidia Budgets to Local Vendors",
+      "sentAt": "2026-12-02"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/rubio-says-possible-nvidia-chips-diversion-should-be-probed",
+      "title": "Rubio Calls Potential Nvidia Chip Diversion a National Security Risk",
+      "sentAt": "2026-12-02"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/meta-muse-charm-review-299-ai-gadget-is-poised-to-rival-smartphone",
+      "title": "Meta Debuts $299 Muse Charm Wearable Gadget",
+      "sentAt": "2026-12-02"
     }
   ]
 }
