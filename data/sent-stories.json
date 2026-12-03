@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
-      "title": "Anthropic Reaches ~$2T Market Cap in Nasdaq Debut",
-      "sentAt": "2026-11-19"
-    },
-    {
-      "url": "https://www.ft.com/content/d42dd235-7b0e-4651-a8d2-f7b7b4963a74",
-      "title": "TSMC and Samsung Halt Certain Chip Shipments to China",
-      "sentAt": "2026-11-19"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-19/iea-sees-data-center-boom-pushing-power-grids-to-the-limit",
-      "title": "IEA Forecasts $4T Global Data Center Investment by 2030",
-      "sentAt": "2026-11-19"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-      "title": "Google Releases Gemini 4 Neon Across Apps and APIs",
-      "sentAt": "2026-11-19"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-19/amd-slides-after-hunterbrook-shorts-stock-cites-circular-deals",
-      "title": "AMD Shares Drop 6%+ on Hunterbrook Short Report",
-      "sentAt": "2026-11-19"
-    },
-    {
-      "url": "https://www.politico.eu/newsletter/brussels-playbook/cyberattack-hits-the-commission/",
-      "title": "Cyberattack Disrupts European Commission Systems for 10+ Days",
-      "sentAt": "2026-11-19"
-    },
-    {
-      "url": "https://www.ft.com/content/46a5cf3c-a827-477f-b72f-e7415565e729",
-      "title": "UK Tribunal Orders Home Office to Acknowledge Apple Secret Order",
-      "sentAt": "2026-11-19"
-    },
-    {
-      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "title": "OpenAI Reports Sharp Rise in Autonomous Agent Workload",
-      "sentAt": "2026-11-19"
-    },
-    {
-      "url": "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/",
-      "title": "Malicious Packages Infiltrate Microsoft Agent Framework on PyPI",
-      "sentAt": "2026-11-19"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-18/binance-secures-6-5-billion-freezing-order-from-abu-dhabi-court",
-      "title": "Binance Secures $6.5B Court Freezing Order After Attack",
-      "sentAt": "2026-11-19"
-    },
-    {
       "url": "https://www.cnbc.com/2026/11/20/anthropic-ipo-greenshoe.html",
       "title": "Anthropic Raises Additional $12.2B as Underwriters Exercise Greenshoe",
       "sentAt": "2026-11-20"
@@ -649,6 +599,56 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-01/meta-muse-charm-review-299-ai-gadget-is-poised-to-rival-smartphone",
       "title": "Meta Debuts $299 Muse Charm Wearable Gadget",
       "sentAt": "2026-12-02"
+    },
+    {
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "title": "Major Tech Companies Back US Guidance on Post-Quantum Cryptography",
+      "sentAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture",
+      "title": "Meta Nears Multi-Billion-Dollar Deals for Google TPUs and Cloud Capacity",
+      "sentAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/databricks-in-talks-for-232-billion-value-with-new-funding",
+      "title": "Databricks in Talks to Raise Up to $3B at a $232B Valuation",
+      "sentAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/",
+      "title": "OpenAI and SpaceX Partner to Bring Models to Grok Build",
+      "sentAt": "2026-12-03"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "title": "Google Releases Gemini 4 Live and Gemini 4 Live Translate",
+      "sentAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.reuters.com/legal/government/california-sues-kalshi-over-alleged-sports-gambling-2026-12-02/",
+      "title": "California Sues Kalshi Over Alleged Illegal Sports Betting",
+      "sentAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin",
+      "title": "Amazon Purchases 120 Blue Origin Launches for Leo Satellites",
+      "sentAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack",
+      "title": "Chinese AI Firms Rush to Distill Google's Gemini 4 Models",
+      "sentAt": "2026-12-03"
+    },
+    {
+      "url": "https://kotaku.com/dan-clancy-steps-down-as-twitch-ceo-2001002686",
+      "title": "Twitch CEO Dan Clancy Announces Plans to Step Down",
+      "sentAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.implicator.ai/salesforce-reports-q3-revenue-up-13-yoy-11-6b-vs-11-5b-est/",
+      "title": "Salesforce Replaces Agentforce ARR Metric with Agentic Work Units",
+      "sentAt": "2026-12-03"
     }
   ]
 }
