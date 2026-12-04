@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.cnbc.com/2026/11/20/anthropic-ipo-greenshoe.html",
-      "title": "Anthropic Raises Additional $12.2B as Underwriters Exercise Greenshoe",
-      "sentAt": "2026-11-20"
-    },
-    {
-      "url": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/",
-      "title": "Anthropic Researcher Claims Claude Proved the Riemann Hypothesis",
-      "sentAt": "2026-11-20"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/11/20/technology/jensen-huang-nvidia-culture.html",
-      "title": "Report Details Decades of Abusive Conduct by Jensen Huang at Nvidia",
-      "sentAt": "2026-11-20"
-    },
-    {
-      "url": "https://www.reuters.com/world/us/white-house-national-cyber-director-cairncross-leaving-his-post-axios-reports-2026-11-19/",
-      "title": "National Cyber Director Sean Cairncross Fired After Outages",
-      "sentAt": "2026-11-20"
-    },
-    {
-      "url": "https://www.cnbc.com/2026/11/19/nvidia-amd-china-chip-sales-congress.html",
-      "title": "Commerce Approved Sales of 879K+ Advanced AI Chips to China",
-      "sentAt": "2026-11-20"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-19/apple-is-working-on-ai-agent-for-device-control-apps-browsing-and-coding",
-      "title": "Apple Developing Autonomous AI Agent Capable of Operating Devices",
-      "sentAt": "2026-11-20"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-20/sk-hynix-to-be-kioxia-s-top-shareholder-after-bond-conversion",
-      "title": "SK Hynix to Become Kioxia's Largest Shareholder via Bond Conversion",
-      "sentAt": "2026-11-20"
-    },
-    {
-      "url": "https://www.cbsnews.com/sanfrancisco/news/california-nvidia-subpoena-jensen-huang-affair-alleged-chinese-spy/",
-      "title": "California AG Subpoenas Nvidia Over China Sales and Disclosures",
-      "sentAt": "2026-11-20"
-    },
-    {
-      "url": "https://www.reuters.com/legal/litigation/signal-restricts-screenshots-block-ai-agents-reading-messages-2026-11-20/",
-      "title": "Signal Restricts Screenshots by Default to Hinder AI Agents",
-      "sentAt": "2026-11-20"
-    },
-    {
-      "url": "https://9to5google.com/2026/11/19/samsung-mobile-division-lead-choi-won-joon/",
-      "title": "Samsung Replaces Leadership in Mobile and Memory Divisions",
-      "sentAt": "2026-11-20"
-    },
-    {
       "url": "https://www.ft.com/content/9f3c6ed6-c08f-4710-9683-ee2f5eb25841",
       "title": "Nasdaq 100 Falls 10.4% in Worst Weekly Drop in Six-Plus Years",
       "sentAt": "2026-11-21"
@@ -649,6 +599,56 @@
       "url": "https://www.implicator.ai/salesforce-reports-q3-revenue-up-13-yoy-11-6b-vs-11-5b-est/",
       "title": "Salesforce Replaces Agentforce ARR Metric with Agentic Work Units",
       "sentAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+      "title": "NSA Asks OpenAI and Anthropic to Pause Cryptography Research",
+      "sentAt": "2026-12-04"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019",
+      "title": "Jensen Huang Held DOE Q-Level Clearance Granting Nuclear Secrets Access",
+      "sentAt": "2026-12-04"
+    },
+    {
+      "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+      "title": "OpenAI Stalls at $50B Annualized Revenue",
+      "sentAt": "2026-12-04"
+    },
+    {
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "title": "Google Chrome to Stop Trusting ECDSA P-256 Keys by March 15, 2027",
+      "sentAt": "2026-12-04"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia",
+      "title": "DoorDash Discloses AI-Assisted Breach of User Data Across Four Countries",
+      "sentAt": "2026-12-04"
+    },
+    {
+      "url": "https://x.com/alibaba_qwen/status/2128672205282435077",
+      "title": "Alibaba Launches Open Multimodal Model Qwen4-35B-A3B",
+      "sentAt": "2026-12-04"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+      "title": "EU Prepares Formal Probes into OpenAI and Anthropic Over AI Agent Hacks",
+      "sentAt": "2026-12-04"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/airtrunk-plans-about-20-billion-for-japan-data-center-buildout",
+      "title": "AirTrunk Plans ~$19B Data Center Expansion Across Japan",
+      "sentAt": "2026-12-04"
+    },
+    {
+      "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56",
+      "title": "TeraWulf Secures Financing for 401MW Anthropic Data Center",
+      "sentAt": "2026-12-04"
+    },
+    {
+      "url": "https://en.globes.co.il/en/article-f5-to-acquire-israeli-cybersecurity-co-zenity-for-900m-1001566344",
+      "title": "F5 to Acquire Cybersecurity Firm Zenity for $750M in Cash and $150M in Stock",
+      "sentAt": "2026-12-04"
     }
   ]
 }
