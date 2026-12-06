@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.ft.com/content/dc7749dc-0f40-44a6-80bc-7f747d383616",
-      "title": "Amazon Nears $7.5B Acquisition of AI Startup Decart",
-      "sentAt": "2026-11-22"
-    },
-    {
-      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-      "title": "Math Communities Validate Alpöge's Proof of the Riemann Hypothesis",
-      "sentAt": "2026-11-22"
-    },
-    {
-      "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-      "title": "Canary Tests Reveal Data Leaks Across AI Routing Services",
-      "sentAt": "2026-11-22"
-    },
-    {
-      "url": "https://www.ft.com/content/dd2a6594-6146-4ff1-ac8e-54749c1fc99f",
-      "title": "AI Server Makers Demand Higher Prices Post-Contract",
-      "sentAt": "2026-11-22"
-    },
-    {
-      "url": "https://www.wsj.com/tech/li-ming-megaspeed-nvidia-chips-china-6260d836",
-      "title": "Associate of Alice Huang Linked to AI Chip Smuggling Ring",
-      "sentAt": "2026-11-22"
-    },
-    {
-      "url": "https://www.reuters.com/world/like-spacex-anthropic-ran-an-unusual-ipo-process-chafing-some-bankers-2026-11-22/",
-      "title": "Anthropic Enforces Strict Secrecy Rules on IPO Banks",
-      "sentAt": "2026-11-22"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/11/20/business/china-ai-investment-spending.html",
-      "title": "Chinese Tech Capex Set to Double to $139B in 2026",
-      "sentAt": "2026-11-22"
-    },
-    {
-      "url": "https://www.scientificamerican.com/article/ai-just-solved-the-real-navier-stokes-problem/",
-      "title": "Researchers Publish AI-Aided Proof of Navier-Stokes Blowup",
-      "sentAt": "2026-11-22"
-    },
-    {
-      "url": "https://gizmodo.com/its-like-gta-musk-touts-video-game-like-update-to-tesla-fsd-2000843584",
-      "title": "Tesla Rolls Out FSD v15 Featuring AI Video Generation",
-      "sentAt": "2026-11-22"
-    },
-    {
-      "url": "https://www.ft.com/content/3cf882c6-0be6-43f5-b01e-b6f765686c8b",
-      "title": "AI Accelerates Cyberattack Planning Against Industrial Gear",
-      "sentAt": "2026-11-22"
-    },
-    {
       "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
       "title": "Nvidia Reinstates Jensen Huang as CEO as NVDA Surges 31%",
       "sentAt": "2026-11-23"
@@ -649,6 +599,56 @@
       "url": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/",
       "title": "Google Releases Android 18 Beta 1 With Biweekly Updates",
       "sentAt": "2026-12-05"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+      "title": "Apple Weighs AI Agent App Store as It Reconsiders iOS",
+      "sentAt": "2026-12-06"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/lawyers-suing-nvidia-seize-gold-mine-in-huang-senate-testimony",
+      "title": "Huang Testimony Boosts Investor Lawsuits Over Smuggled Chips",
+      "sentAt": "2026-12-06"
+    },
+    {
+      "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63",
+      "title": "Huang Scandal Exposes TSMC and SK Hynix Exposure to Nvidia",
+      "sentAt": "2026-12-06"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+      "title": "UK Rejects Dedicated AI Law to Preserve Access to Frontier Models",
+      "sentAt": "2026-12-06"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html",
+      "title": "CIA Alerted Policymakers to National Security Concerns Involving Alice Huang",
+      "sentAt": "2026-12-06"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup",
+      "title": "Fired Float CTO Used Claude in Scheme to Steal Danish Startup Codebase",
+      "sentAt": "2026-12-06"
+    },
+    {
+      "url": "https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm",
+      "title": "SoftBank Acquired and Divested SkyVault AI US Arm Over Megaspeed Ties",
+      "sentAt": "2026-12-06"
+    },
+    {
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
+      "title": "Meta Removes Underage Accounts Under Australian Social Media Ban",
+      "sentAt": "2026-12-06"
+    },
+    {
+      "url": "https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/",
+      "title": "Fortnite Sets Digital Concert Record With 19M+ Attendees for Drake",
+      "sentAt": "2026-12-06"
+    },
+    {
+      "url": "https://www.ft.com/content/3466afbc-a801-4513-8e3a-bf05690cd7da",
+      "title": "Economists Face AI Disruptions Within Their Own Profession",
+      "sentAt": "2026-12-06"
     }
   ]
 }
