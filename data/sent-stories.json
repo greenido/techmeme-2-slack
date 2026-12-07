@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-      "title": "Nvidia Reinstates Jensen Huang as CEO as NVDA Surges 31%",
-      "sentAt": "2026-11-23"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/crowdstrike-reaches-44-billion-cybersecurity-deal-for-zscaler",
-      "title": "CrowdStrike Agrees to Acquire Zscaler in ~$43.9B All-Stock Deal",
-      "sentAt": "2026-11-23"
-    },
-    {
-      "url": "https://www.semafor.com/article/11/23/2026/commerce-to-add-megaspeed-to-trade-blacklist",
-      "title": "US Plans to Place Megaspeed on Trade Blacklist",
-      "sentAt": "2026-11-23"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/11/23/technology/spacex-lawsuit-ai-sexualized-images.html",
-      "title": "Oregon and Virginia Sue SpaceX Over Grok Imagine",
-      "sentAt": "2026-11-23"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/bret-taylor-s-sierra-finalizing-more-than-1-75-billion-round",
-      "title": "AI Startup Sierra Finalizes $1.75B+ Round at $30B Valuation",
-      "sentAt": "2026-11-23"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/11/23/business/elon-musk-ai-anthropic-google.html",
-      "title": "Musk Says SpaceX Is Falling Behind in AI, Rents Out Compute",
-      "sentAt": "2026-11-23"
-    },
-    {
-      "url": "https://z.ai/blog/glm-5.4",
-      "title": "Z.ai Releases 750B-Parameter GLM-5.4 Model",
-      "sentAt": "2026-11-23"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/arm-ceo-extends-contract-through-2033-after-nvidia-approach",
-      "title": "Arm CEO Rene Haas Extends Contract to 2033 After Nvidia Approach",
-      "sentAt": "2026-11-23"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/marlowe-raises-277-million-to-bolster-alternatives-to-nvidia-chips",
-      "title": "Marlowe Raises $277M Seed at $1.15B Valuation for AI Chip Tools",
-      "sentAt": "2026-11-23"
-    },
-    {
-      "url": "https://www.zdnet.com/innovation/claude-ship-code-how-to-try/",
-      "title": "Anthropic Unveils Claude Ship for GitHub Pull Requests",
-      "sentAt": "2026-11-23"
-    },
-    {
       "url": "https://www.ft.com/content/82d3be02-8ac7-4acb-aefa-6e3722ee05cc",
       "title": "Tech Leaders Lobbied Trump and Vance to Reinstate Jensen Huang",
       "sentAt": "2026-11-24"
@@ -649,6 +599,56 @@
       "url": "https://www.ft.com/content/3466afbc-a801-4513-8e3a-bf05690cd7da",
       "title": "Economists Face AI Disruptions Within Their Own Profession",
       "sentAt": "2026-12-06"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms",
+      "title": "Tesla Terminates Merger Talks With SpaceX",
+      "sentAt": "2026-12-07"
+    },
+    {
+      "url": "https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3",
+      "title": "Blue Origin Raises $10B+ at $140B+ Valuation",
+      "sentAt": "2026-12-07"
+    },
+    {
+      "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+      "title": "Filings Reveal Nvidia 2020 GPU Agreement With Beijing",
+      "sentAt": "2026-12-07"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "title": "DoorDash Breach Exposes Data of 273M+ Customers",
+      "sentAt": "2026-12-07"
+    },
+    {
+      "url": "https://x.com/darioamodei/status/2129780817027379486",
+      "title": "Dario Amodei Sets Terms for US AI Pauses",
+      "sentAt": "2026-12-07"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave",
+      "title": "Jane Street Invests Additional $3B in CoreWeave",
+      "sentAt": "2026-12-07"
+    },
+    {
+      "url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23",
+      "title": "California Bill Would Embed State Auditors in AI Firms",
+      "sentAt": "2026-12-07"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+      "title": "Tech Leaders Form Interoperable AI Agent Consortium",
+      "sentAt": "2026-12-07"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html",
+      "title": "The New York Times to Acquire Letterboxd for $330M",
+      "sentAt": "2026-12-07"
+    },
+    {
+      "url": "https://www.bbc.com/news/articles/c6ly59eq830po",
+      "title": "UK Confirms Under-16 Social Media Ban for May 26",
+      "sentAt": "2026-12-07"
     }
   ]
 }
