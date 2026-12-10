@@ -1,106 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.wsj.com/politics/national-security/no-evidence-china-orchestrated-jensen-huangs-affair-officials-brief-congress-00228bb7",
-      "title": "US Officials Find No Evidence of Chinese Espionage in Jensen Huang Affair",
-      "sentAt": "2026-11-25"
-    },
-    {
-      "url": "https://www.ft.com/content/705eb84c-801d-4a96-b908-e366511e886a",
-      "title": "Tech Stocks Tumble as Nasdaq 100 Drops Over 4% in AI Sell-Off",
-      "sentAt": "2026-11-25"
-    },
-    {
-      "url": "https://www.alphaxiv.org/abs/2611.matrix-multiplication-exponent-lower-bound",
-      "title": "OpenAI Preprint Claims to Solve Matrix Multiplication Exponent Problem",
-      "sentAt": "2026-11-25"
-    },
-    {
-      "url": "https://www.ft.com/content/53d4b629-7ae4-4d63-ac37-e773b1dd3af0",
-      "title": "EU Plans €50B Sovereign Tech Equity Fund for AI and Quantum Bets",
-      "sentAt": "2026-11-25"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-25/asia-data-centers-sound-out-us-clients-to-replace-china-demand",
-      "title": "Asian Neoclouds Seek US Clients as Compute Rules Drive Down B300 Costs",
-      "sentAt": "2026-11-25"
-    },
-    {
-      "url": "https://fortune.com/2026/11/25/exclusive-amazon-meta-talks-deal-muse-ai-shopping-agent-blockade/",
-      "title": "Meta and Amazon Weigh Deal to Bring Muse AI to Amazon Platform",
-      "sentAt": "2026-11-25"
-    },
-    {
-      "url": "https://www.wired.com/story/inside-trumps-demands-to-another-chips-ceo/",
-      "title": "Court Files Detail US Pressure Campaign for 10% Intel Stake",
-      "sentAt": "2026-11-25"
-    },
-    {
-      "url": "https://www.reuters.com/business/media-telecom/us-authorizes-spacex-deploy-1-million-satellites-data-centers-space-2026-11-25/",
-      "title": "FCC Grants SpaceX Approval for 1M Space Data Center Satellites",
-      "sentAt": "2026-11-25"
-    },
-    {
-      "url": "https://apnews.com/article/australia-digital-duty-care-law-tech-harm-b3f044575e9d8106f30a14eee2b89a81",
-      "title": "Australia Passes Online Safety Law Threatening Multibillion-Dollar Fines",
-      "sentAt": "2026-11-25"
-    },
-    {
-      "url": "https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident",
-      "title": "US Treasury's FinCEN Probes System Breach After Unauthorized Access",
-      "sentAt": "2026-11-25"
-    },
-    {
-      "url": "https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370",
-      "title": "Nvidia Halts AI Server Shipments to Four Southeast Asian Nations",
-      "sentAt": "2026-11-26"
-    },
-    {
-      "url": "https://scottaaronson.blog/?p=10379",
-      "title": "AI Labs Reportedly Hold Cryptography-Breaking Breakthroughs",
-      "sentAt": "2026-11-26"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-26/sap-weighs-cutting-at-least-10-000-positions-in-ai-restructuring",
-      "title": "SAP Prepares to Cut at Least 10,000 Jobs in AI Reorganization",
-      "sentAt": "2026-11-26"
-    },
-    {
-      "url": "https://www.wsj.com/tech/memory-chip-shortage-ai-electronics-prices-e58a065a",
-      "title": "Severe Memory Chip Shortage Forces Firms to Open War Rooms",
-      "sentAt": "2026-11-26"
-    },
-    {
-      "url": "https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/",
-      "title": "US Rules Delay Z.ai's 3T Flagship GLM-5.5 to Q1 2027 or Later",
-      "sentAt": "2026-11-26"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-25/neuralink-gets-clearance-for-brain-implant-trial-in-als-patients",
-      "title": "Neuralink Receives FDA Approval for Pivotal ALS Brain Trial",
-      "sentAt": "2026-11-26"
-    },
-    {
-      "url": "https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool",
-      "title": "State Hackers Add AI Penetration Testing Tool ARTEX to Arsenal",
-      "sentAt": "2026-11-26"
-    },
-    {
-      "url": "https://www.ft.com/content/ec820cb6-4983-4ece-8e7b-de116b57525d",
-      "title": "UK FCA Plans DeFi Authorization Rules Following $6.3B Binance Hack",
-      "sentAt": "2026-11-26"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-26/musk-says-every-us-kid-to-get-two-spacex-shares-doubling-pledge",
-      "title": "Musk and SpaceX Pledge ~$18.4B in Shares to US Children",
-      "sentAt": "2026-11-26"
-    },
-    {
-      "url": "https://thenextweb.com/news/avicena-100m-series-c-microled-optical-interconnects-ai",
-      "title": "MicroLED Interconnect Startup Avicena Raises $100M+ Series C",
-      "sentAt": "2026-11-26"
-    },
-    {
       "url": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/",
       "title": "US Air Force Flagship Cloud Platform Breached",
       "sentAt": "2026-11-27"
@@ -649,6 +549,56 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-08/clickhouse-in-talks-for-25-billion-value-with-goldman-led-round",
       "title": "ClickHouse in Talks to Raise ~$500M at $25B Valuation",
       "sentAt": "2026-12-08"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
+      "title": "Nvidia Files 10-Q and Warns of Potential Material Fines",
+      "sentAt": "2026-12-10"
+    },
+    {
+      "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+      "title": "Google Cloud Launches Gemini Agents and Customizable Minis",
+      "sentAt": "2026-12-10"
+    },
+    {
+      "url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
+      "title": "Rivian Unveils D2 Robotaxi with Plans to Deploy 10K on Uber",
+      "sentAt": "2026-12-10"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "title": "Broadcom Posts Q4 Revenue Beat Driven by 245% AI Chip Growth",
+      "sentAt": "2026-12-10"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access",
+      "title": "UK Regulators Probe Meta Over Blocking AI Competitors on WhatsApp",
+      "sentAt": "2026-12-10"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+      "title": "Google Sells First On-Premises Commercial Quantum Computer to MIT",
+      "sentAt": "2026-12-10"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch",
+      "title": "Nscale Scraps $1.65B Acquisition of Anyscale Amid Cash Crunch",
+      "sentAt": "2026-12-10"
+    },
+    {
+      "url": "https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/",
+      "title": "Spotify Cuts ~5% of Staff and Shuts Netherlands Office",
+      "sentAt": "2026-12-10"
+    },
+    {
+      "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/",
+      "title": "AI Agent Search Engine Exa Raises $500M at a $7B Valuation",
+      "sentAt": "2026-12-10"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html",
+      "title": "Kodak Revives Microfilm Lines as Cyberattacks Threaten Records",
+      "sentAt": "2026-12-10"
     }
   ]
 }
