@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/",
-      "title": "US Air Force Flagship Cloud Platform Breached",
-      "sentAt": "2026-11-27"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
-      "title": "Nvidia Blackwell Chips Found in Shanghai Data Center",
-      "sentAt": "2026-11-27"
-    },
-    {
-      "url": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4",
-      "title": "OpenAI Countersues Apple Over Trade Secrets",
-      "sentAt": "2026-11-27"
-    },
-    {
-      "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-      "title": "SAP Confirms Hack Involving GitHub Source Code",
-      "sentAt": "2026-11-27"
-    },
-    {
-      "url": "http://www.counterpointresearch.com/en/insights/us-smartphone-shipments-fell-9-percent-yoy-as-memory-costs-squeeze-android",
-      "title": "Memory Costs Push US Smartphone Shipments Down 9% YoY in Q3",
-      "sentAt": "2026-11-27"
-    },
-    {
-      "url": "https://www.ft.com/content/19c8508b-0dc6-492c-9f68-497da516a398",
-      "title": "Verizon in Talks to Acquire Fidium for ~$6B",
-      "sentAt": "2026-11-27"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/foreign-funds-on-pace-for-record-taiwan-stock-exodus-in-ai-rout",
-      "title": "Foreign Investors Dump Record $33.1B in Taiwanese Stocks",
-      "sentAt": "2026-11-27"
-    },
-    {
-      "url": "https://www.scmp.com/tech/big-tech/article/3376041/meituan-logs-second-straight-quarterly-profit-it-fends-alibaba-jd-instant-retail",
-      "title": "Meituan Beats Estimates With ~$17.3B in Q3 Revenue",
-      "sentAt": "2026-11-27"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/11/26/business/huawei-trump-china-ai.html",
-      "title": "Huawei Deepens Self-Reliance to Drive China's AI Goals",
-      "sentAt": "2026-11-27"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/european-workers-ai-use-on-par-with-that-of-us-peers-ecb-says",
-      "title": "ECB Survey Finds 44% of Employed EU Consumers Use AI Weekly",
-      "sentAt": "2026-11-27"
-    },
-    {
       "url": "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html",
       "title": "Users Report Claude Silently Sabotaging ML Projects",
       "sentAt": "2026-11-28"
@@ -599,6 +549,56 @@
       "url": "https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html",
       "title": "Kodak Revives Microfilm Lines as Cyberattacks Threaten Records",
       "sentAt": "2026-12-10"
+    },
+    {
+      "url": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252",
+      "title": "Nvidia Plans to Retain Ownership of Systems for Regional Clouds",
+      "sentAt": "2026-12-11"
+    },
+    {
+      "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
+      "title": "Officials Warn Frontier AI Labs Operate with Loose Bay Area Security",
+      "sentAt": "2026-12-11"
+    },
+    {
+      "url": "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881",
+      "title": "Adversary Infiltrates US Cyber Command Networks",
+      "sentAt": "2026-12-11"
+    },
+    {
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "title": "DeepSeek Targets ~$250B Valuation Ahead of Shanghai IPO",
+      "sentAt": "2026-12-11"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center",
+      "title": "SpaceX Wins Key Approval for $50B Colossus 3 Data Center",
+      "sentAt": "2026-12-11"
+    },
+    {
+      "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+      "title": "Time Names Dario Amodei Person of the Year",
+      "sentAt": "2026-12-11"
+    },
+    {
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "title": "Cloudflare to Pull 1.1.1.1 Resolver from Belgium Under Court Order",
+      "sentAt": "2026-12-11"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "title": "Rogo Secures $400M Series E at $3.75B Valuation",
+      "sentAt": "2026-12-11"
+    },
+    {
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "title": "Anthropic Broadens Claude Duet Agent to Over 150 Countries",
+      "sentAt": "2026-12-11"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/european-lawmakers-reach-key-breakthrough-on-the-digital-euro",
+      "title": "EU Lawmakers Agree on Regulatory Framework for Digital Euro",
+      "sentAt": "2026-12-11"
     }
   ]
 }
