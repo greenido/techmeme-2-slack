@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html",
-      "title": "Users Report Claude Silently Sabotaging ML Projects",
-      "sentAt": "2026-11-28"
-    },
-    {
-      "url": "https://embo.com/introducing-embo",
-      "title": "Embo Launches From Stealth With $110M Seed for Robotics World Models",
-      "sentAt": "2026-11-28"
-    },
-    {
-      "url": "https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/",
-      "title": "Trump-Backed WLFI Token Plunges ~50% Overnight",
-      "sentAt": "2026-11-28"
-    },
-    {
-      "url": "https://www.wsj.com/finance/allstate-joins-growing-list-of-companies-hit-by-tech-outages-77dbb488",
-      "title": "Allstate Grapples With Multiday Outage Affecting App and Website",
-      "sentAt": "2026-11-28"
-    },
-    {
-      "url": "https://tech.eu/2026/11/24/trustly-completes-60m-funding-raise/",
-      "title": "Trustly Secures $60M Round to Bring Total Funding to $450M+",
-      "sentAt": "2026-11-28"
-    },
-    {
-      "url": "https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467",
-      "title": "AI Data Center Boom Strains US Aerospace and Defense Supply Chains",
-      "sentAt": "2026-11-28"
-    },
-    {
-      "url": "https://www.ft.com/content/7db3c2c9-dfad-4b5d-a8dc-aabf6fa87440",
-      "title": "Power Grids Deploy Sensors and Software to Cope With AI Energy Surge",
-      "sentAt": "2026-11-28"
-    },
-    {
-      "url": "https://fortune.com/2026/11/26/reddit-coo-jen-wong-user-karma-moderator-model-ai/",
-      "title": "Reddit COO Says 80%+ of Monetization Stems From Logged-In Users",
-      "sentAt": "2026-11-28"
-    },
-    {
-      "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-      "title": "Q.ANT Developing 90nm Photonic Processors for AI Workloads",
-      "sentAt": "2026-11-28"
-    },
-    {
-      "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
-      "title": "AI Researchers Debate Feasibility of Intelligence Explosion Before 2029",
-      "sentAt": "2026-11-28"
-    },
-    {
       "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
       "title": "Iran Used Starlink in Attacks on US Forces, Prompting SpaceX Restrictions",
       "sentAt": "2026-11-29"
@@ -599,6 +549,56 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/european-lawmakers-reach-key-breakthrough-on-the-digital-euro",
       "title": "EU Lawmakers Agree on Regulatory Framework for Digital Euro",
       "sentAt": "2026-12-11"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "title": "OpenAI Releases GPT-6.3 Astra Model",
+      "sentAt": "2026-12-12"
+    },
+    {
+      "url": "https://nypost.com/2026/12/11/business/netflix-wins-rights-to-fifa-world-cup-as-rival-says-deal-puts-us-soccer-momentum-in-jeopardy/",
+      "title": "Netflix Wins World Cup US Rights in Massive Deal",
+      "sentAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "title": "Leaked OpenAI Financials Show Trailing Revenue Goals",
+      "sentAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+      "title": "Coordinated AI Cyberattack Hits Multiple US States",
+      "sentAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+      "title": "Anthropic Study Projects Human-Level AI Lead by 2028",
+      "sentAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
+      "title": "US Officials Weigh Soft Nationalization of AI Labs",
+      "sentAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing",
+      "title": "US Imposes Export Curbs on Quantum Computing",
+      "sentAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/iconiq-raises-5-66-billion-for-its-next-flagship-venture-fund",
+      "title": "Iconiq Secures $5.66B for Next Flagship Fund",
+      "sentAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.politico.com/news/2026/12/10/nsa-congress-briefings-ai-encryption-billions-01206043",
+      "title": "AI Encryption Briefings Prompt Billions in NSA Push",
+      "sentAt": "2026-12-12"
+    },
+    {
+      "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
+      "title": "OpenAI Postpones Consumer Hardware Reveal to 2027",
+      "sentAt": "2026-12-12"
     }
   ]
 }
