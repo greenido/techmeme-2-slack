@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
-      "title": "Iran Used Starlink in Attacks on US Forces, Prompting SpaceX Restrictions",
-      "sentAt": "2026-11-29"
-    },
-    {
-      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
-      "title": "DeepMind Credits RSI Advancements for Frontier AI Resurgence",
-      "sentAt": "2026-11-29"
-    },
-    {
-      "url": "https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia",
-      "title": "Nvidia Imposes Strict Controls Over Neocloud Chip Allocations",
-      "sentAt": "2026-11-29"
-    },
-    {
-      "url": "https://www.businessinsider.com/leopold-aschenbrenner-investor-letter-reaction-tech-investors-elon-musk-2026-11",
-      "title": "Leopold Aschenbrenner's Leaked Q3 Letter Sparks Tech Debate",
-      "sentAt": "2026-11-29"
-    },
-    {
-      "url": "https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449",
-      "title": "Critical Flaw Discovered in India's DIGIT E-Government Platform",
-      "sentAt": "2026-11-29"
-    },
-    {
-      "url": "https://www.thetimes.com/uk/media/article/netflix-viewers-pay-bbc-licence-fee-8jzj0ql68",
-      "title": "UK Plans BBC License Fee Requirement for Streaming Subscribers",
-      "sentAt": "2026-11-29"
-    },
-    {
-      "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
-      "title": "Samsung Previews Humanoid Robot Prototype Ahead of CES",
-      "sentAt": "2026-11-29"
-    },
-    {
-      "url": "https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a",
-      "title": "Newsletter Growth Cools as Substack and Beehiiv Face Headwinds",
-      "sentAt": "2026-11-29"
-    },
-    {
-      "url": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13",
-      "title": "Russian VC Holds Multibillion-Dollar Stake in Tether",
-      "sentAt": "2026-11-29"
-    },
-    {
-      "url": "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai",
-      "title": "Safety Audit of DeepSeek V4 Pro Shows Limited Self-Replication Risks",
-      "sentAt": "2026-11-29"
-    },
-    {
       "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
       "title": "Dario Amodei Urges Congress to Regulate AI Risks and RSI",
       "sentAt": "2026-11-30"
@@ -599,6 +549,56 @@
       "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
       "title": "OpenAI Postpones Consumer Hardware Reveal to 2027",
       "sentAt": "2026-12-12"
+    },
+    {
+      "url": "http://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
+      "title": "Google Suspends Work with Mercor",
+      "sentAt": "2026-12-13"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers",
+      "title": "Texas Grid Operator Delays 18 Data Center Projects Totaling 11GW",
+      "sentAt": "2026-12-13"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
+      "title": "Huawei Forecasts Record Business Scale and Ascend AI Chip Milestone",
+      "sentAt": "2026-12-13"
+    },
+    {
+      "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/",
+      "title": "Character.AI Collected Data on 100M+ Minors, Watchdog Reports",
+      "sentAt": "2026-12-13"
+    },
+    {
+      "url": "https://www.axios.com/pro/health-tech-deals/2026/12/09/kaon-debut-265m-brain-mapping",
+      "title": "Brain Mapping Startup Kaon Raises $265M",
+      "sentAt": "2026-12-13"
+    },
+    {
+      "url": "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674",
+      "title": "Airlines Suffer Data Breach via Payment Processor Apexx",
+      "sentAt": "2026-12-13"
+    },
+    {
+      "url": "https://www.calcalistech.com/ctechnews/article/rjul11eegxx",
+      "title": "Chainalysis Acquires AI Payments Startup Gen Labs for ~$100M",
+      "sentAt": "2026-12-13"
+    },
+    {
+      "url": "https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc",
+      "title": "UK Atomic Energy Authority Contains Cyber Incident",
+      "sentAt": "2026-12-13"
+    },
+    {
+      "url": "https://www.axios.com/pro/health-tech-deals/2026/12/10/zoomlogi-series-a-28m",
+      "title": "Zoomlogi Raises $23M Series A and $5M Seed",
+      "sentAt": "2026-12-13"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/features/2026-12-11/japan-s-elderly-are-turning-to-robot-companions-for-love-and-comfort",
+      "title": "Elderly Companion Robot Market Projected to Reach $16.7B by 2034",
+      "sentAt": "2026-12-13"
     }
   ]
 }
