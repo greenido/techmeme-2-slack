@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "title": "Dario Amodei Urges Congress to Regulate AI Risks and RSI",
-      "sentAt": "2026-11-30"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-      "title": "Anthropic Plans Quantum Algorithm to Break NIST Standard",
-      "sentAt": "2026-11-30"
-    },
-    {
-      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
-      "title": "Nvidia Expands Export Compliance to Non-US Neoclouds",
-      "sentAt": "2026-11-30"
-    },
-    {
-      "url": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/",
-      "title": "AWS Launches AI-Native Productivity Suite AWS Quick",
-      "sentAt": "2026-11-30"
-    },
-    {
-      "url": "https://www.reuters.com/legal/litigation/uk-pm-burnham-highlight-huge-risks-frontier-ai-2026-11-30/",
-      "title": "UK PM Warns Frontier AI Risks Outpacing Human Control",
-      "sentAt": "2026-11-30"
-    },
-    {
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "title": "OpenAI Proposes Principles for Superintelligence Control",
-      "sentAt": "2026-11-30"
-    },
-    {
-      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
-      "title": "Apple Partners With Major Publishers for Siri AI Responses",
-      "sentAt": "2026-11-30"
-    },
-    {
-      "url": "https://apnews.com/article/nvidia-israel-blackwell-ai-eb8da43ddb57206f53777f53a6b877fe",
-      "title": "Nvidia Plans 200,000+ Chip Buildout in Israel by 2030",
-      "sentAt": "2026-11-30"
-    },
-    {
-      "url": "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/",
-      "title": "Government Spyware Discovered on Apple App Store",
-      "sentAt": "2026-11-30"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout",
-      "title": "Bitcoin Plunges 23% in November Wiping Out $350B+",
-      "sentAt": "2026-11-30"
-    },
-    {
       "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7",
       "title": "Jensen Huang Denies Sharing Sensitive Info With Alleged Spy",
       "sentAt": "2026-12-02"
@@ -599,6 +549,56 @@
       "url": "https://www.bloomberg.com/news/features/2026-12-11/japan-s-elderly-are-turning-to-robot-companions-for-love-and-comfort",
       "title": "Elderly Companion Robot Market Projected to Reach $16.7B by 2034",
       "sentAt": "2026-12-13"
+    },
+    {
+      "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
+      "title": "OpenAI Claims Solutions to Long-Standing Math Problems",
+      "sentAt": "2026-12-14"
+    },
+    {
+      "url": "https://unemploymentlabs.com/checkpoint-forensics-2",
+      "title": "Tencent and Alibaba Models Show Blackwell GPU Fingerprints",
+      "sentAt": "2026-12-14"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+      "title": "Chinese Leaders Warn of AI Bubble Risks",
+      "sentAt": "2026-12-14"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking",
+      "title": "Apple Outlines Ambitious 2027 Product Roadmap",
+      "sentAt": "2026-12-14"
+    },
+    {
+      "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+      "title": "Microsoft Azure Storage Failure Hits 30+ Regions",
+      "sentAt": "2026-12-14"
+    },
+    {
+      "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
+      "title": "US-China AI Talks Planned for G20 Stall",
+      "sentAt": "2026-12-14"
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "title": "Game Lures Sidetrack Malicious AI Attack Agents",
+      "sentAt": "2026-12-14"
+    },
+    {
+      "url": "https://en.yna.co.kr/view/AEN20261213001800320",
+      "title": "Samsung Considers ~$226M Investment in Rebellions",
+      "sentAt": "2026-12-14"
+    },
+    {
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+      "title": "Anthropic Surveys 490K People on Global AI Priorities",
+      "sentAt": "2026-12-14"
+    },
+    {
+      "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
+      "title": "PC Prices Surge Over Twice the Rate of Inflation",
+      "sentAt": "2026-12-14"
     }
   ]
 }
