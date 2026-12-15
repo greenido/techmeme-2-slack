@@ -599,6 +599,56 @@
       "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
       "title": "PC Prices Surge Over Twice the Rate of Inflation",
       "sentAt": "2026-12-14"
+    },
+    {
+      "url": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing",
+      "title": "OpenAI Launches Skydive Computer-Use Tool for macOS",
+      "sentAt": "2026-12-15"
+    },
+    {
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "title": "Apple Delays Siri Recap and Live Rewind Features",
+      "sentAt": "2026-12-15"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "title": "Oracle Beats Q2 Estimates Powered by 80% Cloud Growth",
+      "sentAt": "2026-12-15"
+    },
+    {
+      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+      "title": "Google Unveils Proactive Gemini Agent Across Messaging Apps",
+      "sentAt": "2026-12-15"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says",
+      "title": "Perplexity Reaches $35B Valuation with Nvidia Backing",
+      "sentAt": "2026-12-15"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
+      "title": "Cloudflare Signs Landmark $8.6B+ AI Infrastructure Deal",
+      "sentAt": "2026-12-15"
+    },
+    {
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "title": "DeepSeek Releases DeepSeek-V4.1-Flash-1214 AI Model",
+      "sentAt": "2026-12-15"
+    },
+    {
+      "url": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254",
+      "title": "Microsoft .NET Flaw Exploited Against 80+ US Agencies",
+      "sentAt": "2026-12-15"
+    },
+    {
+      "url": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/",
+      "title": "UK Regulator Orders Meta to Keep Rival AI Agents on WhatsApp",
+      "sentAt": "2026-12-15"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project",
+      "title": "Anthropic Backs Financing for $5.25B TeraWulf Data Center",
+      "sentAt": "2026-12-15"
     }
   ]
 }
