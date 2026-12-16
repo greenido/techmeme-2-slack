@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7",
-      "title": "Jensen Huang Denies Sharing Sensitive Info With Alleged Spy",
-      "sentAt": "2026-12-02"
-    },
-    {
-      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-      "title": "Amazon Releases 1.1T-Parameter Open-Weight Ergo Model",
-      "sentAt": "2026-12-02"
-    },
-    {
-      "url": "https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts",
-      "title": "OpenAI on Track to Burn $45B in Cash This Year",
-      "sentAt": "2026-12-02"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html",
-      "title": "US House Passes BAAJA Energy Permitting Overhaul",
-      "sentAt": "2026-12-02"
-    },
-    {
-      "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d",
-      "title": "Warren Buffett Dies at 96",
-      "sentAt": "2026-12-02"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-to-tout-space-computers-us-production-at-washington-expo",
-      "title": "Nvidia Unveils Space AI Servers and Foxconn Houston Partnership",
-      "sentAt": "2026-12-02"
-    },
-    {
-      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
-      "title": "GPT-6 Astra Solves AISI Zero Energy Cyber Range",
-      "sentAt": "2026-12-02"
-    },
-    {
-      "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
-      "title": "Chinese Tech Giants Shift 2027 Nvidia Budgets to Local Vendors",
-      "sentAt": "2026-12-02"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/rubio-says-possible-nvidia-chips-diversion-should-be-probed",
-      "title": "Rubio Calls Potential Nvidia Chip Diversion a National Security Risk",
-      "sentAt": "2026-12-02"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/meta-muse-charm-review-299-ai-gadget-is-poised-to-rival-smartphone",
-      "title": "Meta Debuts $299 Muse Charm Wearable Gadget",
-      "sentAt": "2026-12-02"
-    },
-    {
       "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
       "title": "Major Tech Companies Back US Guidance on Post-Quantum Cryptography",
       "sentAt": "2026-12-03"
@@ -649,6 +599,56 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project",
       "title": "Anthropic Backs Financing for $5.25B TeraWulf Data Center",
       "sentAt": "2026-12-15"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas",
+      "title": "TSMC Selects Texas for $22.6B Semiconductor Manufacturing Campus",
+      "sentAt": "2026-12-16"
+    },
+    {
+      "url": "https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/",
+      "title": "Trump Administration Requests $50B in AI Funding for DOD",
+      "sentAt": "2026-12-16"
+    },
+    {
+      "url": "https://x.com/semianalysis_/status/2132922319513239687",
+      "title": "OpenAI In-House Jalapeño Chip Tops Nvidia in Benchmark",
+      "sentAt": "2026-12-16"
+    },
+    {
+      "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/",
+      "title": "The New York Times Inks AI Licensing Agreement with Google",
+      "sentAt": "2026-12-16"
+    },
+    {
+      "url": "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit/",
+      "title": "Researcher Reveals hotd0g Zero-Day Exploit Affecting iOS",
+      "sentAt": "2026-12-16"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+      "title": "Oracle Confirms Microsoft Ended Major Cloud Infrastructure Deal",
+      "sentAt": "2026-12-16"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
+      "title": "Anthropic, Meta, and OpenAI Expose Russian AI Recruitment Scheme",
+      "sentAt": "2026-12-16"
+    },
+    {
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface",
+      "title": "Draft US SAFE AI Act Proposes Frontier Developer Liability",
+      "sentAt": "2026-12-16"
+    },
+    {
+      "url": "https://www.reuters.com/world/china/inspur-linked-firms-shipped-4-billion-servers-bytedance-after-us-blacklist-2026-12-16/",
+      "title": "ByteDance Received At Least $4B in Servers Linked to Inspur",
+      "sentAt": "2026-12-16"
+    },
+    {
+      "url": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
+      "title": "Doppel Secures $150M Series D at $1.25B Valuation",
+      "sentAt": "2026-12-16"
     }
   ]
 }
