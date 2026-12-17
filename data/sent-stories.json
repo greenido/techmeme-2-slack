@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "title": "Major Tech Companies Back US Guidance on Post-Quantum Cryptography",
-      "sentAt": "2026-12-03"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture",
-      "title": "Meta Nears Multi-Billion-Dollar Deals for Google TPUs and Cloud Capacity",
-      "sentAt": "2026-12-03"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/databricks-in-talks-for-232-billion-value-with-new-funding",
-      "title": "Databricks in Talks to Raise Up to $3B at a $232B Valuation",
-      "sentAt": "2026-12-03"
-    },
-    {
-      "url": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/",
-      "title": "OpenAI and SpaceX Partner to Bring Models to Grok Build",
-      "sentAt": "2026-12-03"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-      "title": "Google Releases Gemini 4 Live and Gemini 4 Live Translate",
-      "sentAt": "2026-12-03"
-    },
-    {
-      "url": "https://www.reuters.com/legal/government/california-sues-kalshi-over-alleged-sports-gambling-2026-12-02/",
-      "title": "California Sues Kalshi Over Alleged Illegal Sports Betting",
-      "sentAt": "2026-12-03"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin",
-      "title": "Amazon Purchases 120 Blue Origin Launches for Leo Satellites",
-      "sentAt": "2026-12-03"
-    },
-    {
-      "url": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack",
-      "title": "Chinese AI Firms Rush to Distill Google's Gemini 4 Models",
-      "sentAt": "2026-12-03"
-    },
-    {
-      "url": "https://kotaku.com/dan-clancy-steps-down-as-twitch-ceo-2001002686",
-      "title": "Twitch CEO Dan Clancy Announces Plans to Step Down",
-      "sentAt": "2026-12-03"
-    },
-    {
-      "url": "https://www.implicator.ai/salesforce-reports-q3-revenue-up-13-yoy-11-6b-vs-11-5b-est/",
-      "title": "Salesforce Replaces Agentforce ARR Metric with Agentic Work Units",
-      "sentAt": "2026-12-03"
-    },
-    {
       "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
       "title": "NSA Asks OpenAI and Anthropic to Pause Cryptography Research",
       "sentAt": "2026-12-04"
@@ -649,6 +599,56 @@
       "url": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
       "title": "Doppel Secures $150M Series D at $1.25B Valuation",
       "sentAt": "2026-12-16"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+      "title": "Howard Lutnick Testifies on Chip Export Controls",
+      "sentAt": "2026-12-17"
+    },
+    {
+      "url": "https://www.independent.ie/business/tiktok-hit-with-record-1.9bn-eu-fine-for-slot-machine-style-addictive-algorithms/a/166353153.html",
+      "title": "EU Fines TikTok Record €1.91B Over Addictive Design",
+      "sentAt": "2026-12-17"
+    },
+    {
+      "url": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/",
+      "title": "Micron Plans $25B US Packaging Facility in New York",
+      "sentAt": "2026-12-17"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
+      "title": "Physical Intelligence Raises $1.5B at $20.6B Valuation",
+      "sentAt": "2026-12-17"
+    },
+    {
+      "url": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23",
+      "title": "Mathematician Uses GPT-6.3 Astra to Crack Encryption",
+      "sentAt": "2026-12-17"
+    },
+    {
+      "url": "https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix",
+      "title": "Chinese Tech Giants Push to Cut Memory Chip Contracts",
+      "sentAt": "2026-12-17"
+    },
+    {
+      "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/",
+      "title": "SpaceX and Broadcom Developing Custom AI Chip",
+      "sentAt": "2026-12-17"
+    },
+    {
+      "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
+      "title": "Sergey Brin's AI Push Prompts Google Departures",
+      "sentAt": "2026-12-17"
+    },
+    {
+      "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
+      "title": "Candiru Spyware Linked to Zero-Click WeChat Exploit",
+      "sentAt": "2026-12-17"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "title": "Allstate Confirms Outage Caused by AI Cyberattacks",
+      "sentAt": "2026-12-17"
     }
   ]
 }
