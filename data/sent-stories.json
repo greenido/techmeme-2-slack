@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
-      "title": "NSA Asks OpenAI and Anthropic to Pause Cryptography Research",
-      "sentAt": "2026-12-04"
-    },
-    {
-      "url": "https://www.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019",
-      "title": "Jensen Huang Held DOE Q-Level Clearance Granting Nuclear Secrets Access",
-      "sentAt": "2026-12-04"
-    },
-    {
-      "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
-      "title": "OpenAI Stalls at $50B Annualized Revenue",
-      "sentAt": "2026-12-04"
-    },
-    {
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "title": "Google Chrome to Stop Trusting ECDSA P-256 Keys by March 15, 2027",
-      "sentAt": "2026-12-04"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia",
-      "title": "DoorDash Discloses AI-Assisted Breach of User Data Across Four Countries",
-      "sentAt": "2026-12-04"
-    },
-    {
-      "url": "https://x.com/alibaba_qwen/status/2128672205282435077",
-      "title": "Alibaba Launches Open Multimodal Model Qwen4-35B-A3B",
-      "sentAt": "2026-12-04"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
-      "title": "EU Prepares Formal Probes into OpenAI and Anthropic Over AI Agent Hacks",
-      "sentAt": "2026-12-04"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/airtrunk-plans-about-20-billion-for-japan-data-center-buildout",
-      "title": "AirTrunk Plans ~$19B Data Center Expansion Across Japan",
-      "sentAt": "2026-12-04"
-    },
-    {
-      "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56",
-      "title": "TeraWulf Secures Financing for 401MW Anthropic Data Center",
-      "sentAt": "2026-12-04"
-    },
-    {
-      "url": "https://en.globes.co.il/en/article-f5-to-acquire-israeli-cybersecurity-co-zenity-for-900m-1001566344",
-      "title": "F5 to Acquire Cybersecurity Firm Zenity for $750M in Cash and $150M in Stock",
-      "sentAt": "2026-12-04"
-    },
-    {
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "title": "Anthropic and OpenAI Find Cryptography Weaknesses",
       "sentAt": "2026-12-05"
@@ -649,6 +599,56 @@
       "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
       "title": "Allstate Confirms Outage Caused by AI Cyberattacks",
       "sentAt": "2026-12-17"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "title": "Nvidia Pressures Neoclouds to Enforce US Export Restrictions",
+      "sentAt": "2026-12-18"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "title": "Micron Posts Surging Q1 Revenue and Net Income",
+      "sentAt": "2026-12-18"
+    },
+    {
+      "url": "https://www.reuters.com/legal/government/payments-firm-block-agrees-964-million-us-settlement-over-cash-app-2026-12-17/",
+      "title": "Block Agrees to $964M DOJ Anti-Money Laundering Settlement",
+      "sentAt": "2026-12-18"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say",
+      "title": "DOJ and FTC Mandate Antitrust Filings for Reverse Acquihires",
+      "sentAt": "2026-12-18"
+    },
+    {
+      "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
+      "title": "Huawei Aims to Double AI Chip Shipments to 2M+ in 2027",
+      "sentAt": "2026-12-18"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/japan-s-renesas-to-buy-us-software-firm-aras-for-2-25-billion",
+      "title": "Renesas to Acquire Aras Corp. for $2.25B in Cash",
+      "sentAt": "2026-12-18"
+    },
+    {
+      "url": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d",
+      "title": "SpaceX Sued in First Wrongful Death Case Involving Grok",
+      "sentAt": "2026-12-18"
+    },
+    {
+      "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+      "title": "US Megabanks Suspect State Actors Behind AI Cyberattacks",
+      "sentAt": "2026-12-18"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "title": "Google Search Mandates Account Sign-In Past Page Three",
+      "sentAt": "2026-12-18"
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "title": "Perplexity Debuts Perplexity for Engineering Coding Agent",
+      "sentAt": "2026-12-18"
     }
   ]
 }
