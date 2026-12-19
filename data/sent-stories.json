@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "title": "Anthropic and OpenAI Find Cryptography Weaknesses",
-      "sentAt": "2026-12-05"
-    },
-    {
-      "url": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
-      "title": "House Committee Questions Nvidia's Huang on Chip Smuggling",
-      "sentAt": "2026-12-05"
-    },
-    {
-      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-      "title": "Nvidia Delays 10-Q Filing Over Financial Reporting Weaknesses",
-      "sentAt": "2026-12-05"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "title": "OpenAI Ad Business Hits $3B Run Rate Off Cyber Monday",
-      "sentAt": "2026-12-05"
-    },
-    {
-      "url": "https://www.cbsnews.com/news/jensen-huang-nvidia-security-clearance-resignation/",
-      "title": "Jensen Huang's Nuclear Clearance Rescinded Following CEO Resignation",
-      "sentAt": "2026-12-05"
-    },
-    {
-      "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
-      "title": "Amazon Details Custom Silicon Ahead of External Chip Sales",
-      "sentAt": "2026-12-05"
-    },
-    {
-      "url": "https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/",
-      "title": "Trump Media Transfers $25M for Crypto Margin Call",
-      "sentAt": "2026-12-05"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger",
-      "title": "MI6 Chief Urges AI Crisis Hotlines Between West and China",
-      "sentAt": "2026-12-05"
-    },
-    {
-      "url": "https://www.a16z.news/p/charts-of-the-week-situation-monitoring",
-      "title": "X Time Spent Surges ~40% YTD Per Sensor Tower",
-      "sentAt": "2026-12-05"
-    },
-    {
-      "url": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/",
-      "title": "Google Releases Android 18 Beta 1 With Biweekly Updates",
-      "sentAt": "2026-12-05"
-    },
-    {
       "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
       "title": "Apple Weighs AI Agent App Store as It Reconsiders iOS",
       "sentAt": "2026-12-06"
@@ -649,6 +599,56 @@
       "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
       "title": "Perplexity Debuts Perplexity for Engineering Coding Agent",
       "sentAt": "2026-12-18"
+    },
+    {
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Anthropic to Restrict Claude LLM Pretraining Research for Safety",
+      "sentAt": "2026-12-19"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "title": "Google Launches Gemini Helium for High-Volume and Complex Workloads",
+      "sentAt": "2026-12-19"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "title": "Google DeepMind Interpretability Lead Resigns Warning of AI Catastrophe",
+      "sentAt": "2026-12-19"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "title": "OpenAI Releases GPT-Live-1.2 with Full-Duplex Audio and Video",
+      "sentAt": "2026-12-19"
+    },
+    {
+      "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local/",
+      "title": "Meta Releases Muse Glimmer 1.5 Open-Weight Model and Inference Engine",
+      "sentAt": "2026-12-19"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+      "title": "FAA Considers Shifting Air Traffic Controller Duties to AI",
+      "sentAt": "2026-12-19"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/bessent-spoke-to-nvidia-board-on-security-company-tells-senator",
+      "title": "Nvidia Discloses Board Discussions with US Officials Over Huang's Status",
+      "sentAt": "2026-12-19"
+    },
+    {
+      "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
+      "title": "Soldier Convicted for Trading Polymarket Bets with Classified Intelligence",
+      "sentAt": "2026-12-19"
+    },
+    {
+      "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+      "title": "Microsoft Moves Up Post-Quantum Cryptography Deadline to the End of 2027",
+      "sentAt": "2026-12-19"
+    },
+    {
+      "url": "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/",
+      "title": "Annual Crypto Theft Hits Record $10B in 2026",
+      "sentAt": "2026-12-19"
     }
   ]
 }
