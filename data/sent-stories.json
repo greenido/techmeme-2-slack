@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
-      "title": "Apple Weighs AI Agent App Store as It Reconsiders iOS",
-      "sentAt": "2026-12-06"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/lawyers-suing-nvidia-seize-gold-mine-in-huang-senate-testimony",
-      "title": "Huang Testimony Boosts Investor Lawsuits Over Smuggled Chips",
-      "sentAt": "2026-12-06"
-    },
-    {
-      "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63",
-      "title": "Huang Scandal Exposes TSMC and SK Hynix Exposure to Nvidia",
-      "sentAt": "2026-12-06"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
-      "title": "UK Rejects Dedicated AI Law to Preserve Access to Frontier Models",
-      "sentAt": "2026-12-06"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html",
-      "title": "CIA Alerted Policymakers to National Security Concerns Involving Alice Huang",
-      "sentAt": "2026-12-06"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup",
-      "title": "Fired Float CTO Used Claude in Scheme to Steal Danish Startup Codebase",
-      "sentAt": "2026-12-06"
-    },
-    {
-      "url": "https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm",
-      "title": "SoftBank Acquired and Divested SkyVault AI US Arm Over Megaspeed Ties",
-      "sentAt": "2026-12-06"
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
-      "title": "Meta Removes Underage Accounts Under Australian Social Media Ban",
-      "sentAt": "2026-12-06"
-    },
-    {
-      "url": "https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/",
-      "title": "Fortnite Sets Digital Concert Record With 19M+ Attendees for Drake",
-      "sentAt": "2026-12-06"
-    },
-    {
-      "url": "https://www.ft.com/content/3466afbc-a801-4513-8e3a-bf05690cd7da",
-      "title": "Economists Face AI Disruptions Within Their Own Profession",
-      "sentAt": "2026-12-06"
-    },
-    {
       "url": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms",
       "title": "Tesla Terminates Merger Talks With SpaceX",
       "sentAt": "2026-12-07"
@@ -649,6 +599,56 @@
       "url": "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/",
       "title": "Annual Crypto Theft Hits Record $10B in 2026",
       "sentAt": "2026-12-19"
+    },
+    {
+      "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+      "title": "Anthropic Releases Rattle Programming Language",
+      "sentAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/19/nyregion/hochul-ny-surveillance-pricing-ban-veto.html",
+      "title": "New York Governor Vetoes Surveillance Pricing Ban",
+      "sentAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s",
+      "title": "Palo Alto Networks to Acquire Clutch Security for ~$500M",
+      "sentAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf",
+      "title": "Water Stress Threatens India's Data Center Boom",
+      "sentAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+      "title": "IT Graduate Hiring Drops Sharply Across Indian Universities",
+      "sentAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1",
+      "title": "Amazon Rolls Out AI Smart Glasses for Delivery Drivers",
+      "sentAt": "2026-12-20"
+    },
+    {
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan",
+      "title": "Japanese Consortium Noetra Debuts Physical AI Models",
+      "sentAt": "2026-12-20"
+    },
+    {
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom",
+      "title": "Kioxia to Buy Toshiba Philippine SSD Plant for $186M+",
+      "sentAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "title": "Hacker Sentenced to 8+ Years for Energy Sector Intrusions",
+      "sentAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/sixth-street-invests-in-broker-free-energy-marketplace-enmacc",
+      "title": "Commodities Platform Enmacc Secures €75M Led by Sixth Street",
+      "sentAt": "2026-12-20"
     }
   ]
 }
