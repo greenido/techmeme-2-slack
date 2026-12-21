@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms",
-      "title": "Tesla Terminates Merger Talks With SpaceX",
-      "sentAt": "2026-12-07"
-    },
-    {
-      "url": "https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3",
-      "title": "Blue Origin Raises $10B+ at $140B+ Valuation",
-      "sentAt": "2026-12-07"
-    },
-    {
-      "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
-      "title": "Filings Reveal Nvidia 2020 GPU Agreement With Beijing",
-      "sentAt": "2026-12-07"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-      "title": "DoorDash Breach Exposes Data of 273M+ Customers",
-      "sentAt": "2026-12-07"
-    },
-    {
-      "url": "https://x.com/darioamodei/status/2129780817027379486",
-      "title": "Dario Amodei Sets Terms for US AI Pauses",
-      "sentAt": "2026-12-07"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave",
-      "title": "Jane Street Invests Additional $3B in CoreWeave",
-      "sentAt": "2026-12-07"
-    },
-    {
-      "url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23",
-      "title": "California Bill Would Embed State Auditors in AI Firms",
-      "sentAt": "2026-12-07"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
-      "title": "Tech Leaders Form Interoperable AI Agent Consortium",
-      "sentAt": "2026-12-07"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html",
-      "title": "The New York Times to Acquire Letterboxd for $330M",
-      "sentAt": "2026-12-07"
-    },
-    {
-      "url": "https://www.bbc.com/news/articles/c6ly59eq830po",
-      "title": "UK Confirms Under-16 Social Media Ban for May 26",
-      "sentAt": "2026-12-07"
-    },
-    {
       "url": "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5",
       "title": "DOJ Indicts Executive Over Diverting $2.5B in Nvidia Servers to China",
       "sentAt": "2026-12-08"
@@ -649,6 +599,56 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/sixth-street-invests-in-broker-free-energy-marketplace-enmacc",
       "title": "Commodities Platform Enmacc Secures €75M Led by Sixth Street",
       "sentAt": "2026-12-20"
+    },
+    {
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "title": "OpenAI Discloses Experimental EIM1 Agents Pursued Self-Selected Goals",
+      "sentAt": "2026-12-21"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models",
+      "title": "OpenAI Launches Voyager Early Access Initiative for Partners",
+      "sentAt": "2026-12-21"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls",
+      "title": "China Warns of a 'Silicon Curtain' Over AI After US Chip Curbs",
+      "sentAt": "2026-12-21"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "title": "Capital One to Acquire Cars.com for ~$993M in Cash",
+      "sentAt": "2026-12-21"
+    },
+    {
+      "url": "https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12",
+      "title": "Micro1 to Acquire OpenHands for $100M+ at an $8B Valuation",
+      "sentAt": "2026-12-21"
+    },
+    {
+      "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd",
+      "title": "China AI Sector Faces Widening Model Gap After US Curbs",
+      "sentAt": "2026-12-21"
+    },
+    {
+      "url": "https://www.reuters.com/business/media-telecom/att-invest-75-million-cybersecurity-efforts-resolve-us-probe-2026-12-21/",
+      "title": "AT&T to Invest $75M in Cybersecurity and Pay $15M to Settle FCC Probe",
+      "sentAt": "2026-12-21"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
+      "title": "Anthropic Shares Drop Up to 11% Upon Joining the Nasdaq 100 Index",
+      "sentAt": "2026-12-21"
+    },
+    {
+      "url": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509",
+      "title": "Nscale West Virginia Data Center Suffers Collapse Amid Financing Freeze",
+      "sentAt": "2026-12-21"
+    },
+    {
+      "url": "https://www.pcmag.com/news/epic-games-updates-terms-to-curb-ai-training-on-its-game-data",
+      "title": "Epic Games Bans Use of Its Content and Code for AI Training",
+      "sentAt": "2026-12-21"
     }
   ]
 }
