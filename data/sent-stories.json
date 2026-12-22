@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5",
-      "title": "DOJ Indicts Executive Over Diverting $2.5B in Nvidia Servers to China",
-      "sentAt": "2026-12-08"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
-      "title": "Anthropic and OpenAI Crack Encryption Standard, Alarming NSA",
-      "sentAt": "2026-12-08"
-    },
-    {
-      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-      "title": "Microsoft Calls on Congress to Enact AI Legislation in H1 2027",
-      "sentAt": "2026-12-08"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-amazon-cloud-units-hit-by-eu-s-big-tech-rules",
-      "title": "European Commission Designates AWS and Azure as DMA Gatekeepers",
-      "sentAt": "2026-12-08"
-    },
-    {
-      "url": "https://x.com/__alpoge__/status/2130080183470411888",
-      "title": "Anthropic Researcher Claims Claude Proved Major Math Conjectures",
-      "sentAt": "2026-12-08"
-    },
-    {
-      "url": "https://research.meta.ai/blog/muse-ember-1-1",
-      "title": "Meta Releases Muse Ember 1.1 with Cut-Rate Token Pricing",
-      "sentAt": "2026-12-08"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
-      "title": "Google Debuts Nano Banana 3 for Advanced Image Editing",
-      "sentAt": "2026-12-08"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
-      "title": "The New York Times Sues SpaceX AI Unit SpaceXSI Over Grok Training",
-      "sentAt": "2026-12-08"
-    },
-    {
-      "url": "https://www.nbcnews.com/politics/national-security/state-department-payment-tool-shuts-hack-sources-say-rcna613305",
-      "title": "State Department Shuts Down Embassy Payment System Following Breach",
-      "sentAt": "2026-12-08"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/clickhouse-in-talks-for-25-billion-value-with-goldman-led-round",
-      "title": "ClickHouse in Talks to Raise ~$500M at $25B Valuation",
-      "sentAt": "2026-12-08"
-    },
-    {
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
       "title": "Nvidia Files 10-Q and Warns of Potential Material Fines",
       "sentAt": "2026-12-10"
@@ -649,6 +599,56 @@
       "url": "https://www.pcmag.com/news/epic-games-updates-terms-to-curb-ai-training-on-its-game-data",
       "title": "Epic Games Bans Use of Its Content and Code for AI Training",
       "sentAt": "2026-12-21"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "title": "US House Unanimously Passes Sweeping AI Chip Export Package",
+      "sentAt": "2026-12-22"
+    },
+    {
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6",
+      "sentAt": "2026-12-22"
+    },
+    {
+      "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7",
+      "title": "Anthropic Targets Mid-2027 for Economically Valuable RSI",
+      "sentAt": "2026-12-22"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "title": "SAP in Exclusive Talks to Buy AI Startup Pigment for $3B",
+      "sentAt": "2026-12-22"
+    },
+    {
+      "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
+      "title": "Chinese Tech Giants Commit to Buying 2M+ Intel AI Chips",
+      "sentAt": "2026-12-22"
+    },
+    {
+      "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+      "title": "The Browser Company Shuts Down Arc Browser After Five Years",
+      "sentAt": "2026-12-22"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-openai-costs-force-changes-at-tech-firms-like-perplexity-harvey",
+      "title": "AI Model Costs Squeezed Leading Startups into Negative Margins",
+      "sentAt": "2026-12-22"
+    },
+    {
+      "url": "https://www.reuters.com/legal/litigation/ftc-suing-roblox-misleading-parents-child-safety-2026-12-21/",
+      "title": "FTC Sues Roblox and CEO Over Alleged Child Safety Deceptions",
+      "sentAt": "2026-12-22"
+    },
+    {
+      "url": "https://x.com/artificialanlys/status/2135204301094150176",
+      "title": "Moonshot AI Kimi K3.2 Flash Matches MiniMax-M4 and GPT-6.3",
+      "sentAt": "2026-12-22"
+    },
+    {
+      "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe",
+      "title": "Google Launches Antigravity Apps While Excluding Europe",
+      "sentAt": "2026-12-22"
     }
   ]
 }
