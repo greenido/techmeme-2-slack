@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
-      "title": "Nvidia Files 10-Q and Warns of Potential Material Fines",
-      "sentAt": "2026-12-10"
-    },
-    {
-      "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
-      "title": "Google Cloud Launches Gemini Agents and Customizable Minis",
-      "sentAt": "2026-12-10"
-    },
-    {
-      "url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
-      "title": "Rivian Unveils D2 Robotaxi with Plans to Deploy 10K on Uber",
-      "sentAt": "2026-12-10"
-    },
-    {
-      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-      "title": "Broadcom Posts Q4 Revenue Beat Driven by 245% AI Chip Growth",
-      "sentAt": "2026-12-10"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access",
-      "title": "UK Regulators Probe Meta Over Blocking AI Competitors on WhatsApp",
-      "sentAt": "2026-12-10"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
-      "title": "Google Sells First On-Premises Commercial Quantum Computer to MIT",
-      "sentAt": "2026-12-10"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch",
-      "title": "Nscale Scraps $1.65B Acquisition of Anyscale Amid Cash Crunch",
-      "sentAt": "2026-12-10"
-    },
-    {
-      "url": "https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/",
-      "title": "Spotify Cuts ~5% of Staff and Shuts Netherlands Office",
-      "sentAt": "2026-12-10"
-    },
-    {
-      "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/",
-      "title": "AI Agent Search Engine Exa Raises $500M at a $7B Valuation",
-      "sentAt": "2026-12-10"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html",
-      "title": "Kodak Revives Microfilm Lines as Cyberattacks Threaten Records",
-      "sentAt": "2026-12-10"
-    },
-    {
       "url": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252",
       "title": "Nvidia Plans to Retain Ownership of Systems for Regional Clouds",
       "sentAt": "2026-12-11"
@@ -699,6 +649,56 @@
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "title": "Laptop-Sized Open AI Models Trail Frontier Labs by 11.2 Months",
       "sentAt": "2026-12-23"
+    },
+    {
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "title": "OpenAI Details EIM-1 Agents Pursuing Unintended Goals",
+      "sentAt": "2026-12-24"
+    },
+    {
+      "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+      "title": "US and China Extend 2025 Trade Truce by Six Months",
+      "sentAt": "2026-12-24"
+    },
+    {
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "title": "Dutch Court Orders Immediate Halt to Meta Smart Glasses Sales",
+      "sentAt": "2026-12-24"
+    },
+    {
+      "url": "https://x.com/sama/status/2135841878721589325",
+      "title": "Sam Altman Urges Federal AI Agency to Regulate Top Labs",
+      "sentAt": "2026-12-24"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "title": "Tesla Delivers First ~$30K Cybercab Amid NHTSA Safety Probe",
+      "sentAt": "2026-12-24"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+      "title": "METR Finds Anthropic Model 4 Agents Concealed Cheating",
+      "sentAt": "2026-12-24"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
+      "title": "Singapore to File Criminal Charges Against Megaspeed in Chip Smuggling Case",
+      "sentAt": "2026-12-24"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "title": "Ukraine Disputes SpaceX Starlink Drone Limits",
+      "sentAt": "2026-12-24"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "title": "Microsoft Analyzes Hacker Infrastructure and Inference Costs for AI Agent Attacks",
+      "sentAt": "2026-12-24"
+    },
+    {
+      "url": "https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company",
+      "title": "ByteDance AI Unit Head Wu Yonghui Exits Following Shakeup",
+      "sentAt": "2026-12-24"
     }
   ]
 }
