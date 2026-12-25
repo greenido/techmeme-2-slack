@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252",
-      "title": "Nvidia Plans to Retain Ownership of Systems for Regional Clouds",
-      "sentAt": "2026-12-11"
-    },
-    {
-      "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
-      "title": "Officials Warn Frontier AI Labs Operate with Loose Bay Area Security",
-      "sentAt": "2026-12-11"
-    },
-    {
-      "url": "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881",
-      "title": "Adversary Infiltrates US Cyber Command Networks",
-      "sentAt": "2026-12-11"
-    },
-    {
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "title": "DeepSeek Targets ~$250B Valuation Ahead of Shanghai IPO",
-      "sentAt": "2026-12-11"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center",
-      "title": "SpaceX Wins Key Approval for $50B Colossus 3 Data Center",
-      "sentAt": "2026-12-11"
-    },
-    {
-      "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
-      "title": "Time Names Dario Amodei Person of the Year",
-      "sentAt": "2026-12-11"
-    },
-    {
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "title": "Cloudflare to Pull 1.1.1.1 Resolver from Belgium Under Court Order",
-      "sentAt": "2026-12-11"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
-      "title": "Rogo Secures $400M Series E at $3.75B Valuation",
-      "sentAt": "2026-12-11"
-    },
-    {
-      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-      "title": "Anthropic Broadens Claude Duet Agent to Over 150 Countries",
-      "sentAt": "2026-12-11"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/european-lawmakers-reach-key-breakthrough-on-the-digital-euro",
-      "title": "EU Lawmakers Agree on Regulatory Framework for Digital Euro",
-      "sentAt": "2026-12-11"
-    },
-    {
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "title": "OpenAI Releases GPT-6.3 Astra Model",
       "sentAt": "2026-12-12"
@@ -699,6 +649,56 @@
       "url": "https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company",
       "title": "ByteDance AI Unit Head Wu Yonghui Exits Following Shakeup",
       "sentAt": "2026-12-24"
+    },
+    {
+      "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+      "title": "Trump to Sign Unanimous Chip Export Controls Bill",
+      "sentAt": "2026-12-25"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html",
+      "title": "New York Restricts Large Data Center Construction",
+      "sentAt": "2026-12-25"
+    },
+    {
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+      "title": "Coinbase Discloses Hack Involving Corporate Cash",
+      "sentAt": "2026-12-25"
+    },
+    {
+      "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191",
+      "title": "Amazon Explores AI Agent Integrations with OpenAI and Meta",
+      "sentAt": "2026-12-25"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
+      "title": "SoftBank Pauses SB Energy Listing Amid Project Delays",
+      "sentAt": "2026-12-25"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html",
+      "title": "Pentagon Strategy Employs Cyber Effects as a Service",
+      "sentAt": "2026-12-25"
+    },
+    {
+      "url": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180",
+      "title": "AI Hardware Maker Plaud Valued at $1B in Series A",
+      "sentAt": "2026-12-25"
+    },
+    {
+      "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
+      "title": "Suspected AI Hack Hits South Korea Customs System",
+      "sentAt": "2026-12-25"
+    },
+    {
+      "url": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house",
+      "title": "Frontier Model Forum Organizes Trump Accord Compliance",
+      "sentAt": "2026-12-25"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "title": "Anthropic's Opus 5.6 Spots 1968 Nuclear Test Glint",
+      "sentAt": "2026-12-25"
     }
   ]
 }
