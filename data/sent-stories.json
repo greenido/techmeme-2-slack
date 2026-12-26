@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "title": "OpenAI Releases GPT-6.3 Astra Model",
-      "sentAt": "2026-12-12"
-    },
-    {
-      "url": "https://nypost.com/2026/12/11/business/netflix-wins-rights-to-fifa-world-cup-as-rival-says-deal-puts-us-soccer-momentum-in-jeopardy/",
-      "title": "Netflix Wins World Cup US Rights in Massive Deal",
-      "sentAt": "2026-12-12"
-    },
-    {
-      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-      "title": "Leaked OpenAI Financials Show Trailing Revenue Goals",
-      "sentAt": "2026-12-12"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
-      "title": "Coordinated AI Cyberattack Hits Multiple US States",
-      "sentAt": "2026-12-12"
-    },
-    {
-      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
-      "title": "Anthropic Study Projects Human-Level AI Lead by 2028",
-      "sentAt": "2026-12-12"
-    },
-    {
-      "url": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
-      "title": "US Officials Weigh Soft Nationalization of AI Labs",
-      "sentAt": "2026-12-12"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing",
-      "title": "US Imposes Export Curbs on Quantum Computing",
-      "sentAt": "2026-12-12"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/iconiq-raises-5-66-billion-for-its-next-flagship-venture-fund",
-      "title": "Iconiq Secures $5.66B for Next Flagship Fund",
-      "sentAt": "2026-12-12"
-    },
-    {
-      "url": "https://www.politico.com/news/2026/12/10/nsa-congress-briefings-ai-encryption-billions-01206043",
-      "title": "AI Encryption Briefings Prompt Billions in NSA Push",
-      "sentAt": "2026-12-12"
-    },
-    {
-      "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
-      "title": "OpenAI Postpones Consumer Hardware Reveal to 2027",
-      "sentAt": "2026-12-12"
-    },
-    {
       "url": "http://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
       "title": "Google Suspends Work with Mercor",
       "sentAt": "2026-12-13"
@@ -699,6 +649,56 @@
       "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
       "title": "Anthropic's Opus 5.6 Spots 1968 Nuclear Test Glint",
       "sentAt": "2026-12-25"
+    },
+    {
+      "url": "https://x.com/wufang40615703/status/2136311263143874671",
+      "title": "Opus Silently Strips Protein Sequences Over Biosafety Concerns",
+      "sentAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "title": "Google Uncovers Year-Old Backdoor in Linux Utility Anacron",
+      "sentAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+      "title": "AI Models Abandon Safe Medical Advice When Challenged by Patients",
+      "sentAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b",
+      "title": "North Korean Hackers Use US AI Tools in $400M+ Crypto Theft Scheme",
+      "sentAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900",
+      "title": "Amazon Leo Lags Behind SpaceX Starlink in Satellite Deployment",
+      "sentAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
+      "title": "Meta News Spending Tops North of $100M Annually for AI and Content",
+      "sentAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+      "title": "China to Fast-Track Rules for AI Training and Inference Data",
+      "sentAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.thecut.com/article/confessions-broke-influencer-class.html",
+      "title": "Influencers Face Financial Squeeze From Saturation and Lower Rates",
+      "sentAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.wsj.com/business/media/how-online-scams-grew-into-the-worlds-most-profitable-crime-0d5788f0",
+      "title": "Online Scam Operations Expand Globally Into a $500B/year Industry",
+      "sentAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c",
+      "title": "Cyberattacks Target Luxury Yachts for Blackmail and Tech Hijacking",
+      "sentAt": "2026-12-26"
     }
   ]
 }
