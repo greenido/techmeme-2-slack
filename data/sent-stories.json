@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "http://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
-      "title": "Google Suspends Work with Mercor",
-      "sentAt": "2026-12-13"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers",
-      "title": "Texas Grid Operator Delays 18 Data Center Projects Totaling 11GW",
-      "sentAt": "2026-12-13"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
-      "title": "Huawei Forecasts Record Business Scale and Ascend AI Chip Milestone",
-      "sentAt": "2026-12-13"
-    },
-    {
-      "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/",
-      "title": "Character.AI Collected Data on 100M+ Minors, Watchdog Reports",
-      "sentAt": "2026-12-13"
-    },
-    {
-      "url": "https://www.axios.com/pro/health-tech-deals/2026/12/09/kaon-debut-265m-brain-mapping",
-      "title": "Brain Mapping Startup Kaon Raises $265M",
-      "sentAt": "2026-12-13"
-    },
-    {
-      "url": "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674",
-      "title": "Airlines Suffer Data Breach via Payment Processor Apexx",
-      "sentAt": "2026-12-13"
-    },
-    {
-      "url": "https://www.calcalistech.com/ctechnews/article/rjul11eegxx",
-      "title": "Chainalysis Acquires AI Payments Startup Gen Labs for ~$100M",
-      "sentAt": "2026-12-13"
-    },
-    {
-      "url": "https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc",
-      "title": "UK Atomic Energy Authority Contains Cyber Incident",
-      "sentAt": "2026-12-13"
-    },
-    {
-      "url": "https://www.axios.com/pro/health-tech-deals/2026/12/10/zoomlogi-series-a-28m",
-      "title": "Zoomlogi Raises $23M Series A and $5M Seed",
-      "sentAt": "2026-12-13"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/features/2026-12-11/japan-s-elderly-are-turning-to-robot-companions-for-love-and-comfort",
-      "title": "Elderly Companion Robot Market Projected to Reach $16.7B by 2034",
-      "sentAt": "2026-12-13"
-    },
-    {
       "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
       "title": "OpenAI Claims Solutions to Long-Standing Math Problems",
       "sentAt": "2026-12-14"
@@ -699,6 +649,56 @@
       "url": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c",
       "title": "Cyberattacks Target Luxury Yachts for Blackmail and Tech Hijacking",
       "sentAt": "2026-12-26"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+      "title": "SK Hynix Begins Mass-Producing HBM4E Ahead of Schedule",
+      "sentAt": "2026-12-27"
+    },
+    {
+      "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b",
+      "title": "Cyber Response Teams Face Heavy Workloads as Banks Battle AI Attacks",
+      "sentAt": "2026-12-27"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+      "title": "Gulf Nations Face Tighter US Chip Controls and Security Threats",
+      "sentAt": "2026-12-27"
+    },
+    {
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "title": "Google Restricts Gemini From Assisting in Cryptographic Attacks",
+      "sentAt": "2026-12-27"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/hyperliquid-rival-teams-up-with-circle-in-300-million-deal",
+      "title": "Circle Inks $300M Deal with Variational Research",
+      "sentAt": "2026-12-27"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html",
+      "title": "AI Models Reach 100% on the ARC-AGI-3 Benchmark",
+      "sentAt": "2026-12-27"
+    },
+    {
+      "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e",
+      "title": "Mexican Server Hardware Exports Overtake Vehicle Shipments",
+      "sentAt": "2026-12-27"
+    },
+    {
+      "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160",
+      "title": "Kawasaki CEO Dismisses Humanoid Robots for Mass Production",
+      "sentAt": "2026-12-27"
+    },
+    {
+      "url": "https://www.techdirt.com/2026/12/23/lutnicks-patent-office-is-making-bad-patents-harder-to-challenge-his-kids-firm-is-suing-with-his-patents/",
+      "title": "USPTO Push to Dismantle Patent Reviews Sparks Scrutiny",
+      "sentAt": "2026-12-27"
+    },
+    {
+      "url": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e",
+      "title": "Consumers Turn Away from AI-Generated Marketing Materials",
+      "sentAt": "2026-12-27"
     }
   ]
 }
