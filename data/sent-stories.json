@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
-      "title": "OpenAI Claims Solutions to Long-Standing Math Problems",
-      "sentAt": "2026-12-14"
-    },
-    {
-      "url": "https://unemploymentlabs.com/checkpoint-forensics-2",
-      "title": "Tencent and Alibaba Models Show Blackwell GPU Fingerprints",
-      "sentAt": "2026-12-14"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
-      "title": "Chinese Leaders Warn of AI Bubble Risks",
-      "sentAt": "2026-12-14"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking",
-      "title": "Apple Outlines Ambitious 2027 Product Roadmap",
-      "sentAt": "2026-12-14"
-    },
-    {
-      "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
-      "title": "Microsoft Azure Storage Failure Hits 30+ Regions",
-      "sentAt": "2026-12-14"
-    },
-    {
-      "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
-      "title": "US-China AI Talks Planned for G20 Stall",
-      "sentAt": "2026-12-14"
-    },
-    {
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "title": "Game Lures Sidetrack Malicious AI Attack Agents",
-      "sentAt": "2026-12-14"
-    },
-    {
-      "url": "https://en.yna.co.kr/view/AEN20261213001800320",
-      "title": "Samsung Considers ~$226M Investment in Rebellions",
-      "sentAt": "2026-12-14"
-    },
-    {
-      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
-      "title": "Anthropic Surveys 490K People on Global AI Priorities",
-      "sentAt": "2026-12-14"
-    },
-    {
-      "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
-      "title": "PC Prices Surge Over Twice the Rate of Inflation",
-      "sentAt": "2026-12-14"
-    },
-    {
       "url": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing",
       "title": "OpenAI Launches Skydive Computer-Use Tool for macOS",
       "sentAt": "2026-12-15"
@@ -699,6 +649,56 @@
       "url": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e",
       "title": "Consumers Turn Away from AI-Generated Marketing Materials",
       "sentAt": "2026-12-27"
+    },
+    {
+      "url": "https://cnn.com/2026/12/27/politics/trump-ai-chip-smuggling-bill-sign",
+      "title": "Trump Declines to Sign Chip Export Bill Over US-China Ties",
+      "sentAt": "2026-12-28"
+    },
+    {
+      "url": "https://x.com/addyosmani/status/2137276318526148657",
+      "title": "Anthropic Disables PC Profiling Test in Claude Desktop",
+      "sentAt": "2026-12-28"
+    },
+    {
+      "url": "https://www.bbc.com/news/articles/c6wyy9080x2mo",
+      "title": "Singapore Files Anti-Money Laundering Charges Against Megaspeed",
+      "sentAt": "2026-12-28"
+    },
+    {
+      "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a",
+      "title": "OpenAI Faces Pressure to Boost Revenue Ahead of Targeted $1T+ IPO",
+      "sentAt": "2026-12-28"
+    },
+    {
+      "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/",
+      "title": "US Removes Chipmaker CXMT from Pentagon Blacklist",
+      "sentAt": "2026-12-28"
+    },
+    {
+      "url": "https://www.forbes.com/sites/victoriaforster/2026/12/26/large-research-publisher-offline-due-to-major-cyber-attack/",
+      "title": "Springer Nature Systems Taken Offline Following Cyber Incident",
+      "sentAt": "2026-12-28"
+    },
+    {
+      "url": "https://www.theinformation.com/briefings/chinas-legislature-reviews-draft-ai-law",
+      "title": "China's Top Legislature to Review Draft AI Law",
+      "sentAt": "2026-12-28"
+    },
+    {
+      "url": "https://www.politico.com/news/2026/12/27/defense-industry-fears-01227551",
+      "title": "Defense Tech Startups Squeezed by Slow Pentagon Budget Disbursal",
+      "sentAt": "2026-12-28"
+    },
+    {
+      "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "title": "OpenAI Adds iOS Previews to Codex Cloud in ChatGPT",
+      "sentAt": "2026-12-28"
+    },
+    {
+      "url": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/",
+      "title": "Chinese State Banks Plan 15% Cyber Budget Hike for 2027",
+      "sentAt": "2026-12-28"
     }
   ]
 }
