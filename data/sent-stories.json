@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas",
-      "title": "TSMC Selects Texas for $22.6B Semiconductor Manufacturing Campus",
-      "sentAt": "2026-12-16"
-    },
-    {
-      "url": "https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/",
-      "title": "Trump Administration Requests $50B in AI Funding for DOD",
-      "sentAt": "2026-12-16"
-    },
-    {
-      "url": "https://x.com/semianalysis_/status/2132922319513239687",
-      "title": "OpenAI In-House Jalapeño Chip Tops Nvidia in Benchmark",
-      "sentAt": "2026-12-16"
-    },
-    {
-      "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/",
-      "title": "The New York Times Inks AI Licensing Agreement with Google",
-      "sentAt": "2026-12-16"
-    },
-    {
-      "url": "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit/",
-      "title": "Researcher Reveals hotd0g Zero-Day Exploit Affecting iOS",
-      "sentAt": "2026-12-16"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
-      "title": "Oracle Confirms Microsoft Ended Major Cloud Infrastructure Deal",
-      "sentAt": "2026-12-16"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
-      "title": "Anthropic, Meta, and OpenAI Expose Russian AI Recruitment Scheme",
-      "sentAt": "2026-12-16"
-    },
-    {
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface",
-      "title": "Draft US SAFE AI Act Proposes Frontier Developer Liability",
-      "sentAt": "2026-12-16"
-    },
-    {
-      "url": "https://www.reuters.com/world/china/inspur-linked-firms-shipped-4-billion-servers-bytedance-after-us-blacklist-2026-12-16/",
-      "title": "ByteDance Received At Least $4B in Servers Linked to Inspur",
-      "sentAt": "2026-12-16"
-    },
-    {
-      "url": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
-      "title": "Doppel Secures $150M Series D at $1.25B Valuation",
-      "sentAt": "2026-12-16"
-    },
-    {
       "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
       "title": "Howard Lutnick Testifies on Chip Export Controls",
       "sentAt": "2026-12-17"
@@ -694,6 +644,56 @@
       "url": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22",
       "title": "Ohio State Introduces AI-First Curriculum Across All Majors",
       "sentAt": "2026-12-29"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "title": "SpaceX Covertly Trained Grok on Anthropic Models",
+      "sentAt": "2026-12-30"
+    },
+    {
+      "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips",
+      "title": "Oracle Arranges Up to $15.7B Loan to Buy OpenAI Chips",
+      "sentAt": "2026-12-30"
+    },
+    {
+      "url": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement",
+      "title": "Snap Settles Child Safety Suit for Up to $500M",
+      "sentAt": "2026-12-30"
+    },
+    {
+      "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
+      "title": "Google Plans to Match Nvidia Chip Volumes by 2027",
+      "sentAt": "2026-12-30"
+    },
+    {
+      "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55",
+      "title": "Tech Giants Projected to Spend $1.2T on Capex in 2027",
+      "sentAt": "2026-12-30"
+    },
+    {
+      "url": "https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a",
+      "title": "Russia Warns SpaceX Satellites Could Be Targeted Over Starlink",
+      "sentAt": "2026-12-30"
+    },
+    {
+      "url": "https://www.politico.com/news/2026/12/30/trump-signs-ban-on-prediction-market-death-bets-01231024",
+      "title": "Trump Signs Death Bets Act Banning Certain Prediction Contracts",
+      "sentAt": "2026-12-30"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange",
+      "title": "South Korea Regulators Block Naver Acquisition of Dunamu",
+      "sentAt": "2026-12-30"
+    },
+    {
+      "url": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
+      "title": "India Accuses CoinSwitch Over ~$5B in Cross-Border Activity",
+      "sentAt": "2026-12-30"
+    },
+    {
+      "url": "https://fortune.com/2026/12/29/firefox-browser-revenue-ceo-anthony-enzor-demeo-interview/",
+      "title": "Mozilla Highlights DMA Gains and Eyes $800M+ Revenue in 2027",
+      "sentAt": "2026-12-30"
     }
   ]
 }
