@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
-      "title": "Howard Lutnick Testifies on Chip Export Controls",
-      "sentAt": "2026-12-17"
-    },
-    {
-      "url": "https://www.independent.ie/business/tiktok-hit-with-record-1.9bn-eu-fine-for-slot-machine-style-addictive-algorithms/a/166353153.html",
-      "title": "EU Fines TikTok Record €1.91B Over Addictive Design",
-      "sentAt": "2026-12-17"
-    },
-    {
-      "url": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/",
-      "title": "Micron Plans $25B US Packaging Facility in New York",
-      "sentAt": "2026-12-17"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
-      "title": "Physical Intelligence Raises $1.5B at $20.6B Valuation",
-      "sentAt": "2026-12-17"
-    },
-    {
-      "url": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23",
-      "title": "Mathematician Uses GPT-6.3 Astra to Crack Encryption",
-      "sentAt": "2026-12-17"
-    },
-    {
-      "url": "https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix",
-      "title": "Chinese Tech Giants Push to Cut Memory Chip Contracts",
-      "sentAt": "2026-12-17"
-    },
-    {
-      "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/",
-      "title": "SpaceX and Broadcom Developing Custom AI Chip",
-      "sentAt": "2026-12-17"
-    },
-    {
-      "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
-      "title": "Sergey Brin's AI Push Prompts Google Departures",
-      "sentAt": "2026-12-17"
-    },
-    {
-      "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
-      "title": "Candiru Spyware Linked to Zero-Click WeChat Exploit",
-      "sentAt": "2026-12-17"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "title": "Allstate Confirms Outage Caused by AI Cyberattacks",
-      "sentAt": "2026-12-17"
-    },
-    {
       "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
       "title": "Nvidia Pressures Neoclouds to Enforce US Export Restrictions",
       "sentAt": "2026-12-18"
@@ -694,6 +644,56 @@
       "url": "https://fortune.com/2026/12/29/firefox-browser-revenue-ceo-anthony-enzor-demeo-interview/",
       "title": "Mozilla Highlights DMA Gains and Eyes $800M+ Revenue in 2027",
       "sentAt": "2026-12-30"
+    },
+    {
+      "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
+      "title": "NSA Warns Cryptographic Algorithms Vulnerable to AI Discoveries",
+      "sentAt": "2026-12-31"
+    },
+    {
+      "url": "https://x.com/darioamodei/status/2138418069097906601",
+      "title": "Anthropic Puts Security First and Backs Compute-Linked Regulation",
+      "sentAt": "2026-12-31"
+    },
+    {
+      "url": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/",
+      "title": "Xcel Energy Inks 20-Year Power Deal for ~$8B Hyperscaler Site",
+      "sentAt": "2026-12-31"
+    },
+    {
+      "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+      "title": "Coinbase Loses ~$87.5M of Corporate Funds to Solana Exploit",
+      "sentAt": "2026-12-31"
+    },
+    {
+      "url": "https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/",
+      "title": "Judge Rejects Tech Giants' Challenge to California Youth Law",
+      "sentAt": "2026-12-31"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+      "title": "Woolworths Loses ~AU$1B in Sales Following Cyberattacks",
+      "sentAt": "2026-12-31"
+    },
+    {
+      "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
+      "title": "Records Show Chinese Chipmakers Rely Heavily on Foreign Equipment",
+      "sentAt": "2026-12-31"
+    },
+    {
+      "url": "https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f",
+      "title": "OpenAI and Apple Prepare New AI Hardware for 2027",
+      "sentAt": "2026-12-31"
+    },
+    {
+      "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
+      "title": "Exposed Key Breaches ~76K Accounts Across 37signals Products",
+      "sentAt": "2026-12-31"
+    },
+    {
+      "url": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab",
+      "title": "Car Buyers Deploy AI Agents to Outmaneuver Dealership Tactics",
+      "sentAt": "2026-12-31"
     }
   ]
 }
