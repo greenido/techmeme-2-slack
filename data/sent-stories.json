@@ -1,56 +1,6 @@
 {
   "stories": [
     {
-      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
-      "title": "Nvidia Pressures Neoclouds to Enforce US Export Restrictions",
-      "sentAt": "2026-12-18"
-    },
-    {
-      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "title": "Micron Posts Surging Q1 Revenue and Net Income",
-      "sentAt": "2026-12-18"
-    },
-    {
-      "url": "https://www.reuters.com/legal/government/payments-firm-block-agrees-964-million-us-settlement-over-cash-app-2026-12-17/",
-      "title": "Block Agrees to $964M DOJ Anti-Money Laundering Settlement",
-      "sentAt": "2026-12-18"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say",
-      "title": "DOJ and FTC Mandate Antitrust Filings for Reverse Acquihires",
-      "sentAt": "2026-12-18"
-    },
-    {
-      "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
-      "title": "Huawei Aims to Double AI Chip Shipments to 2M+ in 2027",
-      "sentAt": "2026-12-18"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/japan-s-renesas-to-buy-us-software-firm-aras-for-2-25-billion",
-      "title": "Renesas to Acquire Aras Corp. for $2.25B in Cash",
-      "sentAt": "2026-12-18"
-    },
-    {
-      "url": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d",
-      "title": "SpaceX Sued in First Wrongful Death Case Involving Grok",
-      "sentAt": "2026-12-18"
-    },
-    {
-      "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
-      "title": "US Megabanks Suspect State Actors Behind AI Cyberattacks",
-      "sentAt": "2026-12-18"
-    },
-    {
-      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-      "title": "Google Search Mandates Account Sign-In Past Page Three",
-      "sentAt": "2026-12-18"
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
-      "title": "Perplexity Debuts Perplexity for Engineering Coding Agent",
-      "sentAt": "2026-12-18"
-    },
-    {
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "title": "Anthropic to Restrict Claude LLM Pretraining Research for Safety",
       "sentAt": "2026-12-19"
@@ -694,6 +644,56 @@
       "url": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab",
       "title": "Car Buyers Deploy AI Agents to Outmaneuver Dealership Tactics",
       "sentAt": "2026-12-31"
+    },
+    {
+      "url": "https://spacexsi.com/news/grok-5",
+      "title": "SpaceXSI Launches Grok 5 Beta for Coding and Engineering",
+      "sentAt": "2027-01-01"
+    },
+    {
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "title": "Anthropic Accidentally Shared Claude Metadata and Location Data",
+      "sentAt": "2027-01-01"
+    },
+    {
+      "url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
+      "title": "Trump Signs 15-Year Ban on Automotive Tech and AI From Rival Nations",
+      "sentAt": "2027-01-01"
+    },
+    {
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "title": "ChatGPT Mac App Transmitted Uncommitted Git Files to OpenAI",
+      "sentAt": "2027-01-01"
+    },
+    {
+      "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
+      "title": "Tesla Unveils Autonomous Optimus Gen 3 Humanoid Robots",
+      "sentAt": "2027-01-01"
+    },
+    {
+      "url": "https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261",
+      "title": "Virginia Declares Emergency and Activates National Guard Over Cyber Threats",
+      "sentAt": "2027-01-01"
+    },
+    {
+      "url": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
+      "title": "China Drafts Law to Put Critical AI Systems Under State Control",
+      "sentAt": "2027-01-01"
+    },
+    {
+      "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
+      "title": "Incoming House Speaker Hakeem Jeffries Calls for Pause on Advanced AI",
+      "sentAt": "2027-01-01"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html",
+      "title": "Skeptics Reconsider After OpenAI Agents Use Tensor Geometry in Math",
+      "sentAt": "2027-01-01"
+    },
+    {
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "title": "WhatsApp for Mac Compiles Relationship History via Analytics Records",
+      "sentAt": "2027-01-01"
     }
   ]
 }
